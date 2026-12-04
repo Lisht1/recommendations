@@ -746,3 +746,7 @@ tg:198|!unknown|||||https://www.instagram.com/reel/Df-CRHnhexu/?bqrl=MTJkYXM1Y3g
 # автообновление 2026-11-26
 tg:199|!unknown|||||🔥 Цифровые #релизы даже не недели, а дня: 🔘"Обитель зла" - 3 ноября. 🔘"Праймтайм
 tg:200|!unknown|||||🔥Цифровые релизы сегодняшнего дня: Мультфильм "Остров забвения" и фильмы "Тайный
+
+# автообновление 2026-12-04
+tg:201|!unknown|||||https://www.instagram.com/reel/DgPxpArt4KB/?bqrl=bDE2amw2aWF4amVr
+tg:202|!unknown|||||https://www.instagram.com/reel/DaNqtY7ik0Y/?cnvx=YWpra3JmM3k5YXo1
