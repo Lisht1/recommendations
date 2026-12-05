@@ -1,6 +1,6 @@
 # Черновой список рекомендаций
 
-Найдено **575** уникальных названий, из них проверить: **42**, ссылок на Кинопоиск без названия: **18**. Не распознано постов: **39**, пропущено (не про кино): **7**.
+Найдено **576** уникальных названий, из них проверить: **43**, ссылок на Кинопоиск без названия: **18**. Не распознано постов: **37**, пропущено (не про кино): **7**.
 
 Как поправить: напиши в чат номер источника и правильное название, например `tg:89 — Куб (1997)`.
 
@@ -50,6 +50,7 @@
 | Всего одна ночь / One Night Only (2026) | [tg:188](https://t.me/c/2117114565/188) |  |
 | Гадкие лебеди | [tg:190](https://t.me/c/2117114565/190) |  |
 | Karōshi (2027) | [tg:192](https://t.me/c/2117114565/192) |  |
+| В движении / Moving (2023) | [tg:202](https://t.me/c/2117114565/202) | из видео |
 
 ## Фильм (127)
 
@@ -415,7 +416,7 @@
 | Нет игры — нет жизни / No Game No Life (2014) | [tg:76](https://t.me/c/2117114565/76) | из топ-25 коротких аниме |
 | Ниндзя Камуи / Ninja Kamui (2024) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | Новая жизнь гениального целителя в тени / Isshun de Chiryou shiteita no ni Yakutatazu to Tsuihousareta Tensai Chiyushi, Yami Healer to shite Tanoshiku Ikiru (2025) | [ig:84](https://www.instagram.com/reel/DJKA6yjiPdj/) | из видео |
-| Ночь дурака / Fool Night | [tg:189](https://t.me/c/2117114565/189) | из видео |
+| Ночь дурака / Fool Night | [tg:189](https://t.me/c/2117114565/189), [tg:201](https://t.me/c/2117114565/201) | из видео |
 | О движении Земли / Chi: Chikyuu no Undou ni Tsuite (2024) | [tg:127](https://t.me/c/2117114565/127), [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | О движении Земли / Orb: On the Movements of the Earth (2024) | [ig:45](https://www.instagram.com/p/DO8xId-goKA/) | из карусели |
 | Обещанный Неверленд / Yakusoku no Neverland (2019) | [ig:46](https://www.instagram.com/reel/DPghZHDDCKo/) | из видео: Подборка из пяти аниме, где главные герои отличаются выдающимся интеллектом и гениальностью. |
@@ -649,5 +650,3 @@
 - [tg:198](https://t.me/c/2117114565/198) https://www.instagram.com/reel/Df-CRHnhexu/?bqrl=MTJkYXM1Y3gwcXY1Yw==
 - [tg:199](https://t.me/c/2117114565/199) 🔥 Цифровые #релизы даже не недели, а дня: 🔘"Обитель зла" - 3 ноября. 🔘"Праймтайм
 - [tg:200](https://t.me/c/2117114565/200) 🔥Цифровые релизы сегодняшнего дня: Мультфильм "Остров забвения" и фильмы "Тайный
-- [tg:201](https://t.me/c/2117114565/201) https://www.instagram.com/reel/DgPxpArt4KB/?bqrl=bDE2amw2aWF4amVr
-- [tg:202](https://t.me/c/2117114565/202) https://www.instagram.com/reel/DaNqtY7ik0Y/?cnvx=YWpra3JmM3k5YXo1

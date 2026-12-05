@@ -748,5 +748,5 @@ tg:199|!unknown|||||🔥 Цифровые #релизы даже не недел
 tg:200|!unknown|||||🔥Цифровые релизы сегодняшнего дня: Мультфильм "Остров забвения" и фильмы "Тайный
 
 # автообновление 2026-12-04
-tg:201|!unknown|||||https://www.instagram.com/reel/DgPxpArt4KB/?bqrl=bDE2amw2aWF4amVr
-tg:202|!unknown|||||https://www.instagram.com/reel/DaNqtY7ik0Y/?cnvx=YWpra3JmM3k5YXo1
+tg:201|Ночь дурака|Fool Night|2026|A|+|из видео
+tg:202|В движении|Moving|2023|S|?|из видео
