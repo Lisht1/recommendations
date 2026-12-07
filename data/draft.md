@@ -1,6 +1,6 @@
 # Черновой список рекомендаций
 
-Найдено **576** уникальных названий, из них проверить: **43**, ссылок на Кинопоиск без названия: **18**. Не распознано постов: **37**, пропущено (не про кино): **7**.
+Найдено **620** уникальных названий, из них проверить: **43**, ссылок на Кинопоиск без названия: **18**. Не распознано постов: **9**, пропущено (не про кино): **7**.
 
 Как поправить: напиши в чат номер источника и правильное название, например `tg:89 — Куб (1997)`.
 
@@ -52,7 +52,7 @@
 | Karōshi (2027) | [tg:192](https://t.me/c/2117114565/192) |  |
 | В движении / Moving (2023) | [tg:202](https://t.me/c/2117114565/202) | из видео |
 
-## Фильм (127)
+## Фильм (140)
 
 | Название | Источник | Заметка |
 |---|---|---|
@@ -60,6 +60,7 @@
 | 99 франков / 99 francs (2007) | [tg:2](https://t.me/c/2117114565/2) |  |
 | F1 (2025) | [tg:137](https://t.me/c/2117114565/137), [tg:142](https://t.me/c/2117114565/142) |  |
 | Ladies First (2026) | [ig:139](https://www.instagram.com/reel/DYsRMHkE1wD/) |  |
+| Аллея кошмаров / Nightmare Alley (2021) | [tg:156](https://t.me/c/2117114565/156) | Кино для свиданий: красивейшие фильмы |
 | Альтер / Altered (2025) | [ig:193](https://www.instagram.com/reel/DONhYzciJzy/) | Том Фелтон |
 | Артемис Фаул / Artemis Fowl (2020) | [ig:215](https://www.instagram.com/reel/DG6EnlFs9GC/) |  |
 | Банши Инишерина / The Banshees of Inisherin (2022) | [tg:2](https://t.me/c/2117114565/2) |  |
@@ -82,6 +83,7 @@
 | Выход 8 / Exit 8 (2025) | [tg:179](https://t.me/c/2117114565/179) |  |
 | Гамнет / Hamnet (2025) | [tg:137](https://t.me/c/2117114565/137) | номинант на «Оскар» |
 | Гарри Поттер / Harry Potter | [ig:182](https://www.instagram.com/reel/DR2HgaSCUts/) | из видео |
+| Герой / Hero (2002) | [tg:156](https://t.me/c/2117114565/156) | Кино для свиданий: красивейшие фильмы |
 | Главный герой / Free Guy (2021) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Годзилла: Минус один / Godzilla Minus One (2023) | [ig:16](https://www.instagram.com/reel/DVduoDICMbX/), [ig:28](https://www.instagram.com/reel/DSXTiyPiCmI/) | из видео: Автор презентует концепт своего аниме-проекта «Final Bosu» в формате меню Netflix.; из видео: Автор видео презентует концепцию своего оригинального аниме-проекта Final Bosu. |
 | Горе-творец / The Disaster Artist (2017) | [tg:141](https://t.me/c/2117114565/141) |  |
@@ -109,10 +111,13 @@
 | Золотой компас / The Golden Compass (2007) | [ig:182](https://www.instagram.com/reel/DR2HgaSCUts/) | из видео |
 | Идиократия / Idiocracy (2006) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Интуиция / Serendipity (2001) | [ig:182](https://www.instagram.com/reel/DR2HgaSCUts/) | из видео |
+| История бетона / The History of Concrete (2026) | [tg:199](https://t.me/c/2117114565/199) | tmdb=movie/1596296 |
+| Как поймать монстра / Lost River (2014) | [tg:156](https://t.me/c/2117114565/156) | Кино для свиданий: красивейшие фильмы |
 | Каскадёры / The Fall Guy (2024) | [tg:9](https://t.me/c/2117114565/9) |  |
 | Кейт и Лео / Kate & Leopold (2001) | [ig:182](https://www.instagram.com/reel/DR2HgaSCUts/) | из видео |
 | Кит / The Whale (2022) | [ig:224](https://www.instagram.com/reel/C8y93yZOAn9/) | из видео |
 | Клерки / Clerks (1994) | [ig:222](https://www.instagram.com/reel/C_IJM-VsuBy/) | из видео |
+| Клетка / The Cell (2000) | [tg:156](https://t.me/c/2117114565/156) | Кино для свиданий: красивейшие фильмы |
 | Колумбус / Columbus (2017) | [tg:49](https://t.me/c/2117114565/49) |  |
 | Комната / Room (2015) | [ig:224](https://www.instagram.com/reel/C8y93yZOAn9/) | из видео |
 | Конец Оук-стрит / The End of Oak Street (2026) | [ig:155](https://www.instagram.com/reel/DWW6KQfkdYt/) |  |
@@ -135,6 +140,7 @@
 | Не звезди / Menteur (2022) | [ig:196](https://www.instagram.com/reel/DLafH6_OsIP/) |  |
 | Новейший завет / The Brand New Testament (2015) | [tg:115](https://t.me/c/2117114565/115) |  |
 | Носферату / Nosferatu (2024) | [tg:82](https://t.me/c/2117114565/82) |  |
+| Обитель зла / Resident Evil (2026) | [tg:199](https://t.me/c/2117114565/199) | tmdb=movie/1423191 |
 | Олдбой / Oldeuboi (2003) | [ig:223](https://www.instagram.com/reel/C94vt95xhQl/) | из видео |
 | Он – дракон (2015) | [tg:197](https://t.me/c/2117114565/197) |  |
 | Отель «Гранд Будапешт» / The Grand Budapest Hotel (2014) | [ig:223](https://www.instagram.com/reel/C94vt95xhQl/) | из видео |
@@ -147,10 +153,12 @@
 | Подозрительные лица / The Usual Suspects (1995) | [ig:194](https://www.instagram.com/reel/DNGueqRCzXY/) |  |
 | Подстрекатели / The Instigators (2024) | [tg:48](https://t.me/c/2117114565/48) |  |
 | Полночное небо / The Midnight Sky (2020) | [ig:202](https://www.instagram.com/reel/DDy61ZLNKl9/) |  |
+| Прайм-тайм / Primetime (2026) | [tg:199](https://t.me/c/2117114565/199) | tmdb=movie/1375441 |
 | Предчувствие / The Beast (2023) | [tg:23](https://t.me/c/2117114565/23) | La Bête, Бертран Бонелло |
 | Прошлой ночью в Сохо / Last Night in Soho (2021) | [ig:223](https://www.instagram.com/reel/C94vt95xhQl/) | из видео |
 | Радикально / Radical (2023) | [tg:136](https://t.me/c/2117114565/136) |  |
 | Разрисованная вуаль / The Painted Veil (2006) | [tg:2](https://t.me/c/2117114565/2) |  |
+| Разум и чувства / Sense and Sensibility (2026) | [tg:200](https://t.me/c/2117114565/200) | tmdb=movie/1503762 |
 | Рассказы (2012) | [tg:151](https://t.me/c/2117114565/151) |  |
 | Реальные упыри / What We Do in the Shadows (2014) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Реинкарнация / Hereditary (2018) | [ig:224](https://www.instagram.com/reel/C8y93yZOAn9/) | из видео |
@@ -164,8 +172,12 @@
 | Следствие ведут овечки / The Sheep Detectives (2026) | [ig:175](https://www.instagram.com/reel/DSsUGysCFfF/) |  |
 | Сны поездов / Train Dreams (2025) | [tg:137](https://t.me/c/2117114565/137), [tg:142](https://t.me/c/2117114565/142) | номинант на «Оскар» |
 | Солнцестояние / Midsommar (2019) | [ig:224](https://www.instagram.com/reel/C8y93yZOAn9/) | из видео |
+| Список жизни / The Life List (2025) | [ig:209](https://www.instagram.com/reel/DIJSe42sgUk/) | из видео: новый фильм Netflix |
 | Существо с перьями / The Thing with Feathers (2025) | [ig:147](https://www.instagram.com/reel/DSmsMwrDUmb/) |  |
 | Счастливчик Гилмор / Happy Gilmore (1996) | [ig:222](https://www.instagram.com/reel/C_IJM-VsuBy/) | из видео |
+| Тайный дневник Верити / Verity (2026) | [tg:200](https://t.me/c/2117114565/200) | tmdb=movie/1283515 |
+| Твоя мать, твоя мать, твоя мать / Your Mother Your Mother Your Mother (2026) | [tg:199](https://t.me/c/2117114565/199) | tmdb=movie/1437396 |
+| Тетрис / Tetris (2023) | [tg:195](https://t.me/c/2117114565/195) | из видео: Обзор и рекомендация фантастического боевика «Хищные земли». |
 | Тихое место: День первый / A Quiet Place: Day One (2024) | [tg:42](https://t.me/c/2117114565/42) |  |
 | То, что внутри / What's Inside (2024) | [ig:132](https://www.instagram.com/reel/DdOcyMBOIO0/) |  |
 | Тринадцать жизней / Thirteen Lives (2022) | [tg:4](https://t.me/c/2117114565/4) |  |
@@ -173,9 +185,10 @@
 | Удачи, веселья, не сдохни / Good Luck, Have Fun, Don't Die (2025) | [tg:148](https://t.me/c/2117114565/148), [ig:158](https://www.instagram.com/reel/DV5Dns2CjiC/), [ig:187](https://www.instagram.com/reel/DQ95PVCkvb-/) |  |
 | Умница Уилл Хантинг / Good Will Hunting (1997) | [tg:20](https://t.me/c/2117114565/20) |  |
 | Фаворитка / The Favourite (2018) | [tg:2](https://t.me/c/2117114565/2) | сначала «Фаворитка», потом «Великая» |
-| Финикийская схема / The Phoenician Scheme (2025) | [ig:165](https://www.instagram.com/reel/DVEUVVzCAGz/) |  |
+| Финикийская схема / The Phoenician Scheme (2025) | [ig:160](https://www.instagram.com/reel/DSSx5zxjN1f/), [ig:165](https://www.instagram.com/reel/DVEUVVzCAGz/) | из видео: фильм Уэса Андерсона |
 | Форма воды / The Shape of Water (2017) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Франкенштейн / Frankenstein (2025) | [tg:137](https://t.me/c/2117114565/137), [tg:142](https://t.me/c/2117114565/142) | номинант на «Оскар», Гильермо дель Торо |
+| Хищные земли / Elevation (2024) | [tg:195](https://t.me/c/2117114565/195) | из видео: Обзор и рекомендация фантастического боевика «Хищные земли». |
 | Холостяк в Италии / Solo Mio (2026) | [tg:185](https://t.me/c/2117114565/185) |  |
 | Хорошо быть тихоней / The Perks of Being a Wallflower (2012) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Человек — швейцарский нож / Swiss Army Man (2016) | [tg:10](https://t.me/c/2117114565/10) |  |
@@ -184,7 +197,7 @@
 | Я — Куба (1964) | [tg:151](https://t.me/c/2117114565/151) |  |
 | Я, снова я и Ирэн / Me, Myself & Irene (2000) | [ig:222](https://www.instagram.com/reel/C_IJM-VsuBy/) | из видео |
 
-## Сериал (79)
+## Сериал (83)
 
 | Название | Источник | Заметка |
 |---|---|---|
@@ -199,12 +212,14 @@
 | Бухта вдов / Widow's Bay (2026) | [tg:157](https://t.me/c/2117114565/157), [tg:168](https://t.me/c/2117114565/168), [tg:171](https://t.me/c/2117114565/171), [tg:181](https://t.me/c/2117114565/181) |  |
 | Ваша честь / Your Honor (2024) | [ig:206](https://www.instagram.com/reel/DIszpbni5Mx/) | из видео |
 | Великая / The Great (2020) | [tg:2](https://t.me/c/2117114565/2) |  |
+| Вечеринка / The Afterparty (2022) | [tg:198](https://t.me/c/2117114565/198) | из видео: Рекомендация детективного комедийного сериала «Вечеринка», где каждая серия показывает одно расследование через призму разных жанров и взглядов подозр |
 | Властелин колец: Кольца власти / The Lord of the Rings: The Rings of Power (2022) | [tg:128](https://t.me/c/2117114565/128) | 2 сезон |
 | Волшебники / The Magicians (2015) | [ig:208](https://www.instagram.com/reel/DHvG8atNu1q/) |  |
 | Говядина / Beef (2023) | [tg:158](https://t.me/c/2117114565/158) |  |
 | Грань / Fringe (2008) | [ig:172](https://www.instagram.com/reel/DScrBMsDIdl/) |  |
 | Девушка в лесу / The Girl in the Woods (2021) | [ig:170](https://www.instagram.com/reel/DTkbQbgiOSZ/) |  |
 | Денежные проблемы Марго / Margo's Got Money Troubles (2026) | [tg:158](https://t.me/c/2117114565/158) |  |
+| Джентльмены / The Gentlemen (2024) | [tg:183](https://t.me/c/2117114565/183) | 2 сезон; tmdb=tv/236235 |
 | Доминирующий вид / Blood Free (2024) | [ig:206](https://www.instagram.com/reel/DIszpbni5Mx/) | из видео |
 | Дорогуша / Sweetpea (2024) | [ig:214](https://www.instagram.com/reel/DEcxZESIQBk/) | из видео |
 | Жизнь после смерти / After Life (2019) | [tg:2](https://t.me/c/2117114565/2) |  |
@@ -214,7 +229,9 @@
 | Идеальная пара / The Perfect Couple (2024) | [ig:214](https://www.instagram.com/reel/DEcxZESIQBk/) | из видео |
 | Каннам: Обратная сторона / Gangnam B-Side (2024) | [ig:206](https://www.instagram.com/reel/DIszpbni5Mx/) | из видео |
 | Каштановый человечек / The Chestnut Man (2021) | [ig:141](https://www.instagram.com/reel/DYj0FSnKoG0/) | 2 сезон «Прятки» |
+| Квест Вижена / VisionQuest (2026) | [tg:196](https://t.me/c/2117114565/196) | tmdb=tv/213375 |
 | Киностудия / The Studio (2025) | [tg:141](https://t.me/c/2117114565/141), [ig:149](https://www.instagram.com/reel/DW3exGFum4w/) |  |
+| Книжный / Bookish (2025) | [ig:133](https://www.instagram.com/reel/DdzC_u_K0HQ/) | из видео: британский детектив Марка Гэтисса с вайбами Шерлока |
 | Колесо времени / The Wheel of Time (2021) | [ig:199](https://www.instagram.com/reel/DI3D4Zksemt/), [ig:221](https://www.instagram.com/reel/DDXzGeExuUV/) | из видео |
 | Корона / The Crown (2016) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Красота / The Beauty (2026) | [ig:161](https://www.instagram.com/reel/DVoO77KCsI1/) |  |
@@ -268,7 +285,7 @@
 | Эрик / Eric (2024) | [tg:15](https://t.me/c/2117114565/15) |  |
 | Этернавт / El Eternauta (2025) | [ig:204](https://www.instagram.com/reel/DJTxgWTNvCd/) | из видео |
 
-## Аниме (250)
+## Аниме (275)
 
 | Название | Источник | Заметка |
 |---|---|---|
@@ -287,13 +304,13 @@
 | Ангельские ритмы! / Angel Beats! (2010) | [tg:74](https://t.me/c/2117114565/74) | из топ-25 коротких аниме |
 | Аниматрица / The Animatrix (2003) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Атака титанов / Attack on Titan (2013) | [ig:16](https://www.instagram.com/reel/DVduoDICMbX/), [ig:23](https://www.instagram.com/reel/DT-ktNsCDlX/) | из видео: Автор презентует концепт своего аниме-проекта «Final Bosu» в формате меню Netflix.; из видео: Блогер делится концепцией оригинальной аниме-вселенной, где внутренний личностный рост призывает опасного финального босса. |
-| Ателье колдовских шляп / Witch Hat Atelier (2026) | [ig:12](https://www.instagram.com/reel/DWxJ9xBjrIz/) |  |
+| Ателье колдовских шляп / Witch Hat Atelier (2026) | [ig:12](https://www.instagram.com/reel/DWxJ9xBjrIz/), [ig:15](https://www.instagram.com/reel/DWyO6OYCqn-/), [ig:105](https://www.instagram.com/reel/DGSIAJ0tsaf/) | из видео: самое ожидаемое фэнтези-аниме весны; из видео |
 | Афросамурай / Afro Samurai (2007) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Баккано! / Baccano! (2007) | [tg:75](https://t.me/c/2117114565/75) | из топ-25 коротких аниме |
 | Баракамон / Barakamon (2014) | [ig:122](https://www.instagram.com/p/DD7F7zwpZhj/) | из карусели |
 | Бармен: Бокал бога / Bartender: Kami no Glass (2024) | [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео |
 | Бармен: Бокал божества / Bartender: Glass of God (2024) | [ig:122](https://www.instagram.com/p/DD7F7zwpZhj/) | из карусели |
-| Басня / The Fable (2024) | [ig:45](https://www.instagram.com/p/DO8xId-goKA/) | из карусели |
+| Басня / The Fable (2024) | [ig:45](https://www.instagram.com/p/DO8xId-goKA/), [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/) | из карусели; из видео: топ-10 аниме 2024 |
 | Безмятежные скитания в последний час / Girls' Last Tour (2017) | [tg:75](https://t.me/c/2117114565/75) | из топ-25 коротких аниме |
 | Безымянная память / Unnamed Memory Act.2 (2025) | [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
 | Бек / Beck: Mongolian Chop Squad (2004) | [tg:2](https://t.me/c/2117114565/2) |  |
@@ -313,7 +330,7 @@
 | Великий целитель / The Great Cleric (2023) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
 | Вестник апокалипсиса Миногра: Завоевание мира начинается с павшей цивилизации / Isekai Mokushiroku Mynoghra (2025) | [ig:57](https://www.instagram.com/reel/DMoHsMBIXHB/) | из видео |
 | Ветер крепчает / The Wind Rises (2013) | [ig:35](https://www.instagram.com/reel/DP3V9IEDeKd/) |  |
-| Ветролом / Wind Breaker (2024) | [ig:11](https://www.instagram.com/reel/DUP4aupiEjs/), [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/), [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео |
+| Ветролом / Wind Breaker (2024) | [ig:11](https://www.instagram.com/reel/DUP4aupiEjs/), [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/), [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/), [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | 2 сезон; из видео |
 | Виви: Песнь флюоритового глаза / Vivy: Fluorite Eye's Song (2021) | [tg:74](https://t.me/c/2117114565/74) | из топ-25 коротких аниме |
 | Волейбол!! Решающая битва на мусорной свалке / Haikyuu!! Movie: Gomisuteba no Kessen (2024) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | Волчий дождь / Wolf's Rain (2003) | [ig:26](https://www.instagram.com/reel/DThaLYHih32/) |  |
@@ -322,26 +339,30 @@
 | Восход луны / Moonrise (2025) | [ig:81](https://www.instagram.com/reel/DJyuAT4uFRy/), [ig:96](https://www.instagram.com/reel/DIRi3EPOdxA/) |  |
 | Врата Штейна / Steins;Gate (2011) | [ig:79](https://www.instagram.com/p/DKFOMugSbee/) | из карусели |
 | Всепожирающий кит / The All-devouring Whale (2025) | [ig:87](https://www.instagram.com/reel/DJHQb3BpWYT/) |  |
-| Гачиакута / Gachiakuta (2025) | [ig:50](https://www.instagram.com/reel/DOLiYoqEzKu/), [ig:57](https://www.instagram.com/reel/DMoHsMBIXHB/) | из видео |
+| Гаро: Печать пламени / Garo: The Animation (2014) | [ig:100](https://www.instagram.com/reel/DH7ie35t1d6/) | из видео: аниме MAPPA |
+| Гачиакута / Gachiakuta (2025) | [ig:50](https://www.instagram.com/reel/DOLiYoqEzKu/), [ig:57](https://www.instagram.com/reel/DMoHsMBIXHB/), [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/) | из видео |
 | Гнозия / Gnosia (2025) | [ig:43](https://www.instagram.com/reel/DQCC8t6ies6/) |  |
+| Голубая шкатулка / Blue Box (2024) | [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/) | из видео: топ-10 аниме 2024 |
 | Голубая шкатулка / Ao no Hako (2024) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | Голубой период / Blue Period (2021) | [ig:122](https://www.instagram.com/p/DD7F7zwpZhj/) | из карусели |
-| Город, в котором меня нет / Erased (2016) | [tg:74](https://t.me/c/2117114565/74), [ig:35](https://www.instagram.com/reel/DP3V9IEDeKd/) | из топ-25 коротких аниме |
+| Город, в котором меня нет / Erased (2016) | [tg:74](https://t.me/c/2117114565/74), [ig:35](https://www.instagram.com/reel/DP3V9IEDeKd/), [ig:106](https://www.instagram.com/reel/DE4uFchCLYg/), [ig:113](https://www.instagram.com/reel/DDeMj-3oDt9/) | из топ-25 коротких аниме; из видео: 10 из 10 аниме; из видео |
 | Госпожа Кагуя: в любви как на войне / Kaguya-sama: Love Is War (2019) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Грань будущего / All You Need Is Kill (2026) | [ig:103](https://www.instagram.com/reel/DHKXNUzN_iw/) | аниме по той же новелле |
 | Гримгал пепла и иллюзий / Hai to Gensou no Grimgar (2016) | [ig:127](https://www.instagram.com/reel/DEFtcidvGsB/), [ig:129](https://www.instagram.com/reel/DD2LaB3vsvT/) | из видео |
 | Гримгар пепла и иллюзий / Grimgar of Fantasy and Ash (2016) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
 | Гробовщица Чайка / Chaika: The Coffin Princess (2014) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
-| Дандадан / Dan Da Dan (2024) | [tg:68](https://t.me/c/2117114565/68), [ig:102](https://www.instagram.com/reel/DHv5mSGIBCF/), [ig:125](https://www.instagram.com/reel/DBVxfyZAA6K/) |  |
+| Дандадан / Dan Da Dan (2024) | [tg:68](https://t.me/c/2117114565/68), [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/), [ig:102](https://www.instagram.com/reel/DHv5mSGIBCF/), [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/), [ig:125](https://www.instagram.com/reel/DBVxfyZAA6K/) | 2 сезон; из видео; из видео: топ-10 аниме 2024 |
 | Дандадан / Dandadan (2024) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | Дахуфа / Da Hu Fa (2017) | [ig:6](https://www.instagram.com/p/DZR29JdDD7r/) | из карусели |
-| Девичья группа плачет / Girls Band Cry (2024) | [tg:76](https://t.me/c/2117114565/76) | из топ-25 коротких аниме |
+| Девичья группа плачет / Girls Band Cry (2024) | [tg:76](https://t.me/c/2117114565/76), [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/) | из топ-25 коротких аниме; из видео: топ-10 аниме 2024 |
 | Девочка-волшебница Мадока Магика / Puella Magi Madoka Magica (2011) | [tg:74](https://t.me/c/2117114565/74) | из топ-25 коротких аниме |
 | Девушки-пони: Славное дерби — Врата в новую эру / Uma Musume: Pretty Derby - Shin Jidai no Tobira (2024) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
-| Демоны теневого царства / Daemons of the Shadow Realm (2026) | [ig:47](https://www.instagram.com/reel/DPmBki8D8b3/) |  |
+| Демоны теневого царства / Daemons of the Shadow Realm (2026) | [ig:8](https://www.instagram.com/reel/DYKgeBzsexV/), [ig:47](https://www.instagram.com/reel/DPmBki8D8b3/) | из видео: аниме от автора «Стального алхимика» и студии Bones |
+| Детектив за обеденным столом / The Dinner Table Detective (2025) | [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/) | из видео |
 | Дитя погоды / Tenki no ko (2019) | [ig:73](https://www.instagram.com/reel/DLuvfPRIui_/) | из видео |
+| Для тебя, Бессмертный / To Your Eternity (2021) | [ig:106](https://www.instagram.com/reel/DE4uFchCLYg/) | из видео: 10 из 10 аниме |
 | Дневник чужой страны / Journal with Witch (2026) | [ig:1](https://www.instagram.com/reel/Dc_QJKiN9ch/) | Ikoku Nikki |
-| Дни Сакамото / Sakamoto Days (2025) | [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
+| Дни Сакамото / Sakamoto Days (2025) | [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/), [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
 | Добро пожаловать в школу демонов, Ирума-кун / Welcome to Demon School! Iruma-kun (2019) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
 | Доктор Стоун / Dr. STONE (2019) | [ig:46](https://www.instagram.com/reel/DPghZHDDCKo/) | из видео: Подборка из пяти аниме, где главные герои отличаются выдающимся интеллектом и гениальностью. |
 | Доктор Стоун: Научное будущее / Dr. Stone: Science Future (2025) | [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
@@ -361,34 +382,38 @@
 | И наступит рассвет / Hanarokushou ga Akeru Hi ni (2026) | [ig:148](https://www.instagram.com/p/DXY2ozrDFTl/) | из карусели |
 | Игра друзей / Tomodachi Game (2022) | [ig:46](https://www.instagram.com/reel/DPghZHDDCKo/) | из видео: Подборка из пяти аниме, где главные герои отличаются выдающимся интеллектом и гениальностью. |
 | Иллюзия рая / Tengoku Daimakyou (2023) | [tg:127](https://t.me/c/2117114565/127) | из видео |
-| Иллюзия рая / Heavenly Delusion (2023) | [ig:45](https://www.instagram.com/p/DO8xId-goKA/) | из карусели |
+| Иллюзия рая / Heavenly Delusion (2023) | [ig:20](https://www.instagram.com/reel/DU_UqnOAEfP/), [ig:45](https://www.instagram.com/p/DO8xId-goKA/) | из видео: топ-3 непопулярных аниме; из карусели |
 | Интервью с монстрами / Interviews with Monster Girls (2017) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
 | Истинная грусть / Perfect Blue (1997) | [tg:147](https://t.me/c/2117114565/147) |  |
 | Истории монстров / Bakemonogatari (2009) | [ig:25](https://www.instagram.com/reel/DT2dRi3EWQK/) | порядок: Bakemonogatari → Kizumonogatari → … |
 | Истории монстров: Межсезонье и сезон монстров / Monogatari Series: Off & Monster Season (2024) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | Истребитель демонов / Demon Slayer: Kimetsu no Yaiba (2019) | [ig:16](https://www.instagram.com/reel/DVduoDICMbX/), [ig:23](https://www.instagram.com/reel/DT-ktNsCDlX/) | из видео: Автор презентует концепт своего аниме-проекта «Final Bosu» в формате меню Netflix.; из видео: Блогер делится концепцией оригинальной аниме-вселенной, где внутренний личностный рост призывает опасного финального босса. |
 | Йона на заре / Akatsuki no Yona (2014) | [ig:127](https://www.instagram.com/reel/DEFtcidvGsB/) | из видео |
-| Кайдзю номер восемь / Kaiju No. 8 (2024) | [tg:127](https://t.me/c/2117114565/127), [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео |
+| Кайдзю номер восемь / Kaiju No. 8 (2024) | [tg:127](https://t.me/c/2117114565/127), [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/), [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/), [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео; 2 сезон; из видео: топ-10 аниме 2024 |
 | Кайдзю номер восемь / Kaijuu 8-gou (2024) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | Кайдзю номер восемь: Фильм / Kaijuu 8-gou Movie (2025) | [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
 | Как прекрасна луна / Tsuki ga Kirei (2017) | [tg:76](https://t.me/c/2117114565/76) | из топ-25 коротких аниме |
 | Кибервиток / Dennou Coil (2007) | [ig:7](https://www.instagram.com/reel/DZO47UsqHFm/) | из видео: Гость подкаста делится своим топом лучших аниме и выдающихся японских режиссёров. |
 | Киберпанк: Бегущие по краю / Cyberpunk: Edgerunners (2022) | [tg:74](https://t.me/c/2117114565/74), [tg:127](https://t.me/c/2117114565/127) | из топ-25 коротких аниме; из видео |
 | Клеватесс / Clevatess (2025) | [ig:45](https://www.instagram.com/p/DO8xId-goKA/), [ig:57](https://www.instagram.com/reel/DMoHsMBIXHB/) | из карусели; из видео |
+| Клеймор / Claymore (2007) | [ig:104](https://www.instagram.com/reel/DG7eGi3NdpK/) | из видео: три редкие аниме-рекомендации |
 | Клинок, рассекающий демонов / Kimetsu no Yaiba (2019) | [ig:98](https://www.instagram.com/reel/DIQvxwHoTdO/), [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
+| Клинок, рассекающий демонов: Бесконечный замок / Demon Slayer: Kimetsu no Yaiba Infinity Castle (2025) | [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/) | из видео |
 | Ковбой Бибоп / Cowboy Bebop (1998) | [ig:7](https://www.instagram.com/reel/DZO47UsqHFm/) | из видео: Гость подкаста делится своим топом лучших аниме и выдающихся японских режиссёров. |
 | Король драконов / Dragon Raja (2024) | [ig:40](https://www.instagram.com/reel/DNYa-ZpR7L5/) |  |
 | Корона вины / Guilty Crown (2011) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
 | Красный рейнджер становится авантюристом в другом мире / Sentai Red Isekai de Boukensha ni Naru (2025) | [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
+| Крылья Оннеамис (Королевский десант) / Royal Space Force: The Wings of Honnêamise (1987) | [tg:193](https://t.me/c/2117114565/193) | из видео: Рекомендация классического научно-фантастического аниме 1987 года «Крылья Оннеамис». |
 | Куда едет поезд судного дня? / Shuumatsu Train Doko e Iku? (2024) | [tg:21](https://t.me/c/2117114565/21), [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео |
 | Кулинарные скитания в параллельном мире / Campfire Cooking in Another World with My Absurd Skill (2023) | [tg:34](https://t.me/c/2117114565/34) |  |
 | Курение за супермаркетом вместе с тобой / Super no Ura de Tabako Suu Futari | [ig:17](https://www.instagram.com/reel/DVbB9nJEtU-/) | из видео: Блогер рассказывает про романтическое аниме про двух взрослых людей, общающихся за курением возле супермаркета. |
 | Лазарь / Lazarus (2025) | [ig:97](https://www.instagram.com/reel/DIRPwMgCTM9/), [ig:102](https://www.instagram.com/reel/DHv5mSGIBCF/), [ig:210](https://www.instagram.com/reel/DIG-klToq65/) | из видео |
 | Легенда о Хэй / The Legend of Hei (2019) | [ig:60](https://www.instagram.com/reel/DNLa5qXTjIq/) |  |
 | Легенда о Хэй 2 / The Legend of Hei 2 (2025) | [ig:6](https://www.instagram.com/p/DZR29JdDD7r/), [ig:9](https://www.instagram.com/reel/DRKEM1NgHSC/), [ig:61](https://www.instagram.com/reel/DK-gF_opDTF/), [ig:63](https://www.instagram.com/reel/DLhKIF5JR-K/) | из карусели |
-| Лето, когда умер Хикару / The Summer Hikaru Died (2025) | [ig:50](https://www.instagram.com/reel/DOLiYoqEzKu/) |  |
+| Лето, когда умер Хикару / The Summer Hikaru Died (2025) | [ig:50](https://www.instagram.com/reel/DOLiYoqEzKu/), [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/) | из видео |
 | Ликорис Рикойл / Lycoris Recoil (2022) | [tg:75](https://t.me/c/2117114565/75) | из топ-25 коротких аниме |
 | Лорд-стрелок и Ванадис / Lord Marksman and Vanadis (2014) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
+| Любовь с кончиков пальцев / A Sign of Affection (2024) | [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/) | из видео: топ-10 аниме 2024 |
 | Любовь с кончиков пальцев / Yubisaki to Renren (2024) | [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео |
 | Магическая битва / Jujutsu Kaisen (2020) | [tg:127](https://t.me/c/2117114565/127), [ig:16](https://www.instagram.com/reel/DVduoDICMbX/), [ig:19](https://www.instagram.com/reel/DU7ovIrivFz/) | из видео; из видео: Автор презентует концепт своего аниме-проекта «Final Bosu» в формате меню Netflix.; из видео: Обзор и рекомендация кинематографичного аниме-триллера «Смертельная игра ради еды на столе». |
 | Магия и мускулы / Mashle (2023) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/), [ig:125](https://www.instagram.com/reel/DBVxfyZAA6K/) | из видео |
@@ -398,8 +423,9 @@
 | Место дальше, чем Вселенная / A Place Further Than the Universe (2018) | [tg:74](https://t.me/c/2117114565/74) | из топ-25 коротких аниме |
 | Металлическая Руж / Metallic Rouge (2024) | [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео |
 | Меч и жезл Вистории / Tsue to Tsurugi no Wistoria (2024) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
-| Меч охотника на демонов / Sword of the Demon Hunter: Kijin Gentosho (2025) | [ig:101](https://www.instagram.com/reel/DH8ztzJxcfr/) |  |
+| Меч охотника на демонов / Sword of the Demon Hunter: Kijin Gentosho (2025) | [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/), [ig:101](https://www.instagram.com/reel/DH8ztzJxcfr/) | из видео |
 | Могила светлячков / Grave of the Fireflies (1988) | [ig:7](https://www.instagram.com/reel/DZO47UsqHFm/) | из видео: Гость подкаста делится своим топом лучших аниме и выдающихся японских режиссёров. |
+| Может ли существовать дружба между мужчиной и женщиной? / Can a Boy-Girl Friendship Survive? (2025) | [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/) | из видео |
 | Мой счастливый брак / Watashi no Shiawase na Kekkon 2nd Season (2025) | [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
 | Мой уникальный навык делает меня сильным даже на 1 уровне / My Unique Skill Makes Me OP Even at Level 1 (2023) | [ig:114](https://www.instagram.com/reel/DEu-RLFphD-/) |  |
 | Монолог фармацевта / The Apothecary Diaries (2023) | [ig:102](https://www.instagram.com/reel/DHv5mSGIBCF/) |  |
@@ -408,22 +434,26 @@
 | Мы пришельцы / Wareware wa Uchuujin (2026) | [ig:148](https://www.instagram.com/p/DXY2ozrDFTl/) | из карусели |
 | Мёртвые-мёртвые демоны / Dead Dead Demons Dededede Destruction (2024) | [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео |
 | Навсикая из Долины ветров / Nausicaä of the Valley of the Wind (1984) | [tg:147](https://t.me/c/2117114565/147) |  |
-| Начало после конца / The Beginning After the End (2025) | [ig:78](https://www.instagram.com/reel/DLF7k0toWPV/), [ig:121](https://www.instagram.com/reel/DEjoajyxZaE/) | из видео |
-| Невеста чародея / The Ancient Magus' Bride (2017) | [ig:69](https://www.instagram.com/reel/DHQqib_v5m6/) |  |
+| Начало после конца / The Beginning After the End (2025) | [ig:78](https://www.instagram.com/reel/DLF7k0toWPV/), [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/), [ig:121](https://www.instagram.com/reel/DEjoajyxZaE/) | из видео |
+| Невеста чародея / The Ancient Magus' Bride (2017) | [ig:69](https://www.instagram.com/reel/DHQqib_v5m6/), [ig:116](https://www.instagram.com/reel/DEDHuMAv3Bg/) | из видео |
 | Невиданный цветок / Anohana: The Flower We Saw That Day (2011) | [tg:75](https://t.me/c/2117114565/75) | из топ-25 коротких аниме |
 | Нежить-девушка и убийственный фарс / Undead Girl Murder Farce (2023) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
+| Необъятный океан / Grand Blue (2018) | [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/) | 2 сезон; из видео |
 | Необычное такси (2021) | [tg:74](https://t.me/c/2117114565/74), [ig:67](https://www.instagram.com/reel/DMAeArTz9vD/) | исправлено на сайте; tmdb=tv/116727 |
 | Нет игры — нет жизни / No Game No Life (2014) | [tg:76](https://t.me/c/2117114565/76) | из топ-25 коротких аниме |
 | Ниндзя Камуи / Ninja Kamui (2024) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | Новая жизнь гениального целителя в тени / Isshun de Chiryou shiteita no ni Yakutatazu to Tsuihousareta Tensai Chiyushi, Yami Healer to shite Tanoshiku Ikiru (2025) | [ig:84](https://www.instagram.com/reel/DJKA6yjiPdj/) | из видео |
+| Новая жизнь гениального целителя в тени / The Brilliant Healer's New Life in the Shadows (2025) | [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/) | из видео |
 | Ночь дурака / Fool Night | [tg:189](https://t.me/c/2117114565/189), [tg:201](https://t.me/c/2117114565/201) | из видео |
 | О движении Земли / Chi: Chikyuu no Undou ni Tsuite (2024) | [tg:127](https://t.me/c/2117114565/127), [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
-| О движении Земли / Orb: On the Movements of the Earth (2024) | [ig:45](https://www.instagram.com/p/DO8xId-goKA/) | из карусели |
+| О движении Земли / Orb: On the Movements of the Earth (2024) | [ig:45](https://www.instagram.com/p/DO8xId-goKA/), [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/) | из карусели; из видео: топ-10 аниме 2024 |
 | Обещанный Неверленд / Yakusoku no Neverland (2019) | [ig:46](https://www.instagram.com/reel/DPghZHDDCKo/) | из видео: Подборка из пяти аниме, где главные герои отличаются выдающимся интеллектом и гениальностью. |
 | Оборотни / Jin-Roh: The Wolf Brigade (1999) | [ig:7](https://www.instagram.com/reel/DZO47UsqHFm/) | из видео: Гость подкаста делится своим топом лучших аниме и выдающихся японских режиссёров. |
 | Оглянись / Look Back (2024) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
+| Один на вылет / One Outs (2008) | [ig:104](https://www.instagram.com/reel/DG7eGi3NdpK/) | из видео: три редкие аниме-рекомендации |
 | Одинокий рокер! / Bocchi the Rock! (2022) | [tg:74](https://t.me/c/2117114565/74) | из топ-25 коротких аниме |
 | Одинокий среди людей / Hitori no Shita: The Outcast (2016) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
+| Однажды ведьма умрёт / Once Upon a Witch's Death (2025) | [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/) | из видео |
 | Оседлай волну / Ride Your Wave (2019) | [ig:58](https://www.instagram.com/reel/DNNyhGfT8Q3/) |  |
 | Оценщик / Even Given the Worthless "Appraiser" Class, I'm Actually the Strongest (2025) | [ig:120](https://www.instagram.com/reel/DEqRbySB6wF/) |  |
 | Паприка / Paprika (2006) | [tg:147](https://t.me/c/2117114565/147) |  |
@@ -432,32 +462,41 @@
 | Первородный грех Такопи / Takopi's Original Sin (2025) | [tg:111](https://t.me/c/2117114565/111), [ig:50](https://www.instagram.com/reel/DOLiYoqEzKu/), [ig:72](https://www.instagram.com/reel/DL1h1VjTgOb/) | «ОЧЕНЬ ТЯЖЁЛОЕ» |
 | Первородный грех Такопи / Takopi no Genzai (2025) | [ig:57](https://www.instagram.com/reel/DMoHsMBIXHB/) | из видео |
 | Первый слэм-данк / The First Slam Dunk (2022) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
-| Песнь ночных сов / Call of the Night (2022) | [ig:54](https://www.instagram.com/reel/DNgJRrzRHAN/) |  |
+| Перевоплотился в седьмого принца, так что я буду совершенствовать свою магию, как захочу / I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability (2024) | [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/) | 2 сезон; из видео |
+| Песнь ночных сов / Call of the Night (2022) | [ig:54](https://www.instagram.com/reel/DNgJRrzRHAN/), [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/) | 2 сезон; из видео |
 | Пикник в Потусторонье / Otherside Picnic (2021) | [ig:130](https://www.instagram.com/reel/DD4VPIooKvI/) |  |
 | Пинг-понг / Ping Pong the Animation (2014) | [tg:74](https://t.me/c/2117114565/74) | из топ-25 коротких аниме |
 | Письмо для Момо / A Letter to Momo (2011) | [ig:55](https://www.instagram.com/reel/DNlCYxbNAt4/) |  |
-| Плутон / Pluto (2023) | [tg:127](https://t.me/c/2117114565/127) | из видео |
+| Пламенная бригада пожарных / Fire Force (2019) | [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/) | 3 сезон; из видео |
+| Плачущий призрак на пенсии / Let This Grieving Soul Retire (2024) | [ig:112](https://www.instagram.com/reel/DAsH62hInRa/) | из видео |
+| Плутон / Pluto (2023) | [tg:127](https://t.me/c/2117114565/127), [ig:20](https://www.instagram.com/reel/DU_UqnOAEfP/) | из видео; из видео: топ-3 непопулярных аниме |
 | Повелитель тайн / Lord of the Mysteries (2025) | [ig:13](https://www.instagram.com/reel/DVilQfxDWkg/) | из видео: Шуточный ролик о том, как первая серия нового аниме сразу же увлекает зрителя. |
 | Повелитель тайн / Lord of Mysteries (2025) | [ig:50](https://www.instagram.com/reel/DOLiYoqEzKu/), [ig:76](https://www.instagram.com/reel/DLiY68sh1y-/) |  |
 | Повелитель тайн / Guimi Zhi Zhu (2025) | [ig:62](https://www.instagram.com/reel/DMuthkbo6aS/) | из видео |
+| Повседневная жизнь бессмертного короля / Xian Wang de Richang Shenghuo (2020) | [ig:88](https://www.instagram.com/reel/DI1Y74LKAlB/) | из видео: Отрывок из аниме про парня с невероятной скрытой силой, который пытается сдержаться на испытании в магической академии. |
 | Подземелье вкусностей / Dungeon Meshi (2024) | [tg:127](https://t.me/c/2117114565/127), [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/), [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео |
-| Подземелье вкусностей / Delicious in Dungeon (2024) | [ig:45](https://www.instagram.com/p/DO8xId-goKA/) | из карусели |
-| Поднятие уровня в одиночку / Solo Leveling (2024) | [tg:127](https://t.me/c/2117114565/127), [ig:89](https://www.instagram.com/reel/DIwVS9uITR0/), [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/), [ig:121](https://www.instagram.com/reel/DEjoajyxZaE/), [ig:124](https://www.instagram.com/reel/DDiN5UIScdI/) | из видео |
+| Подземелье вкусностей / Delicious in Dungeon (2024) | [ig:45](https://www.instagram.com/p/DO8xId-goKA/), [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/) | из карусели; из видео: топ-10 аниме 2024 |
+| Поднятие уровня в одиночку / Solo Leveling (2024) | [tg:127](https://t.me/c/2117114565/127), [ig:89](https://www.instagram.com/reel/DIwVS9uITR0/), [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/), [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/), [ig:121](https://www.instagram.com/reel/DEjoajyxZaE/), [ig:124](https://www.instagram.com/reel/DDiN5UIScdI/) | из видео; из видео: топ-10 аниме 2024 |
 | Поднятие уровня в одиночку / Solo Leveling Season 2: Arise from the Shadow (2025) | [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
 | Поднятие уровня в одиночку / Ore dake Level Up na Ken (2024) | [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео |
+| Пожалуйста, наденьте их, Такаминэ-сан / Please Put Them On, Takamine-san (2025) | [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/) | из видео |
+| Пока-пока, Земля / Bye Bye, Earth (2024) | [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/) | 2 сезон; из видео |
 | Последний серафим / Seraph of the End (2015) | [ig:122](https://www.instagram.com/p/DD7F7zwpZhj/) | из карусели |
 | Призрак в доспехах / Ghost in the Shell (1995) | [ig:7](https://www.instagram.com/reel/DZO47UsqHFm/), [ig:79](https://www.instagram.com/p/DKFOMugSbee/) | из видео: Гость подкаста делится своим топом лучших аниме и выдающихся японских режиссёров.; из карусели |
 | Принцесса Мононоке / Princess Mononoke (1997) | [tg:147](https://t.me/c/2117114565/147) |  |
 | Провожающая в последний путь Фрирен / Sousou no Frieren (2023) | [tg:127](https://t.me/c/2117114565/127), [ig:19](https://www.instagram.com/reel/DU7ovIrivFz/), [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео; из видео: Обзор и рекомендация кинематографичного аниме-триллера «Смертельная игра ради еды на столе». |
 | Псевдогарем / Giji Harem (2024) | [ig:131](https://www.instagram.com/reel/DDjj8BCombk/) | из видео |
 | Путешествие Элейны / Majo no Tabitabi (2020) | [ig:82](https://www.instagram.com/reel/DJm7fJSB1-L/) | из видео |
+| Радуга: Семеро из шестой камеры второго блока / Rainbow (2010) | [ig:104](https://www.instagram.com/reel/DG7eGi3NdpK/) | из видео: три редкие аниме-рекомендации |
 | Реинкарнация безработного: История о приключениях в другом мире / Mushoku Tensei: Isekai Ittara Honki Dasu (2021) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | Рейтинг короля / Ranking of Kings (2021) | [ig:14](https://www.instagram.com/reel/DWylz3biUoP/) |  |
 | Рождение Китаро: Тайна Гегеге / Kitarou Tanjou: Gegege no Nazo (2023) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | Роза Версаля / Versailles no Bara (2025) | [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
+| Рок — скромность леди / Rock Is a Lady's Modesty (2025) | [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/) | из видео |
 | Руки прочь от кинокружка! / Keep Your Hands Off Eizouken! (2020) | [ig:45](https://www.instagram.com/p/DO8xId-goKA/) | из карусели |
+| Сага о Винланде / Vinland Saga (2019) | [ig:106](https://www.instagram.com/reel/DE4uFchCLYg/) | из видео: 10 из 10 аниме |
 | Салатница чудаков / Henjin no Salad Bowl (2024) | [tg:22](https://t.me/c/2117114565/22) |  |
-| Санни Бой / Sonny Boy (2021) | [tg:75](https://t.me/c/2117114565/75) | из топ-25 коротких аниме |
+| Санни Бой / Sonny Boy (2021) | [tg:75](https://t.me/c/2117114565/75), [ig:20](https://www.instagram.com/reel/DU_UqnOAEfP/) | из топ-25 коротких аниме; из видео: топ-3 непопулярных аниме |
 | Семь смертных грехов: Четыре всадника Апокалипсиса / Nanatsu no Taizai: Mokushiroku no Yonkishi (2023) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
 | Семья шпиона / Spy x Family (2022) | [tg:14](https://t.me/c/2117114565/14), [tg:91](https://t.me/c/2117114565/91) |  |
 | Семья шпиона: Код «белый» / Spy x Family Movie: Code: White (2023) | [ig:119](https://www.instagram.com/reel/DEvIyeiR4dJ/) | из видео |
@@ -466,6 +505,7 @@
 | Сирануи / Shiranui (2026) | [ig:148](https://www.instagram.com/p/DXY2ozrDFTl/) | из карусели |
 | Сказания Земноморья / Tales from Earthsea (2006) | [ig:53](https://www.instagram.com/reel/DKJmVf1sQT2/) |  |
 | Скарлет / Scarlet (2025) | [ig:21](https://www.instagram.com/reel/DU0VRu5ApnR/), [ig:38](https://www.instagram.com/reel/DQtbJCJjD6c/) | Мамору Хосода |
+| Слишком много проигравших героинь! / Makeine: Too Many Losing Heroines! (2024) | [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/) | из видео: топ-10 аниме 2024 |
 | Слишком много проигравших героинь! / Too Many Losing Heroines! (2024) | [ig:122](https://www.instagram.com/p/DD7F7zwpZhj/) | из карусели |
 | Смертельная игра ради еды на столе / Shibou Yuugi de Meshi wo Kuu. (2026) | [ig:19](https://www.instagram.com/reel/DU7ovIrivFz/) | из видео: Обзор и рекомендация кинематографичного аниме-триллера «Смертельная игра ради еды на столе». |
 | Созданный в Бездне / Made in Abyss (2020) | [tg:127](https://t.me/c/2117114565/127) | из видео |
@@ -475,7 +515,7 @@
 | Сто девушек, которые очень-очень-очень-очень-очень сильно тебя любят / Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo 2nd Season (2025) | [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
 | Стометровка / Hyakuemu. (2025) | [tg:126](https://t.me/c/2117114565/126), [ig:24](https://www.instagram.com/reel/DUpsLjFCstS/), [ig:27](https://www.instagram.com/reel/DTBMnX9CFQJ/) |  |
 | Страна самоцветов / Land of the Lustrous (2017) | [tg:75](https://t.me/c/2117114565/75) | из топ-25 коротких аниме |
-| Страна чудес смертников / Deadman Wonderland (2011) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
+| Страна чудес смертников / Deadman Wonderland (2011) | [ig:107](https://www.instagram.com/reel/DFCPCrOtykG/), [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из видео; из карусели |
 | Странствующая ведьма: Путешествие Элейны / Wandering Witch: The Journey of Elaina (2020) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
 | Суперкуб / Super Cube (2025) | [ig:89](https://www.instagram.com/reel/DIwVS9uITR0/) | из видео |
 | Суперкуб / The Super Cube (2025) | [ig:90](https://www.instagram.com/reel/DIk-dRSRAcq/) |  |
@@ -486,6 +526,7 @@
 | Танец льва / I Am What I Am (2021) | [ig:6](https://www.instagram.com/p/DZR29JdDD7r/) | из карусели |
 | Татами-галактика / The Tatami Galaxy (2010) | [tg:75](https://t.me/c/2117114565/75) | из топ-25 коротких аниме |
 | Тацуки Фудзимото: 17-26 / Tatsuki Fujimoto 17-26 (2025) | [ig:34](https://www.instagram.com/reel/DRNbHkwDH__/) |  |
+| Твоя форма / Your Forma (2025) | [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/) | из видео |
 | Твоё имя / Your Name. (2016) | [ig:35](https://www.instagram.com/reel/DP3V9IEDeKd/) |  |
 | Твоё имя / Kimi no Na wa. (2016) | [ig:73](https://www.instagram.com/reel/DLuvfPRIui_/) | из видео |
 | Терминатор Зеро / Terminator Zero (2024) | [tg:37](https://t.me/c/2117114565/37) |  |
@@ -494,6 +535,7 @@
 | Туалетный мальчик Ханако / Jibaku Shounen Hanako-kun 2 (2025) | [ig:126](https://www.instagram.com/reel/DD_GK4YSaQ5/) | из видео |
 | Тюремная школа / Prison School (2015) | [ig:115](https://www.instagram.com/p/DEngZCvzdsc/) | из карусели |
 | Тёмный дворецкий / Black Butler (2008) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
+| Тёмный демон / Tougen Anki (2025) | [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/) | из видео |
 | Убийца гоблинов / Goblin Slayer (2018) | [tg:63](https://t.me/c/2117114565/63) | 18+ |
 | Убить или быть убитым / Kill la Kill (2013) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Умамусуме: Красивое дерби / Umamusume: Pretty Derby (2018) | [ig:22](https://www.instagram.com/reel/DSisTs5CD9s/) | из видео: Мнение о том, что новый сезон аниме «Умамусуме: Красивое дерби» будет отличным |
@@ -523,7 +565,7 @@
 | Я не смог стать героем, поэтому решил найти работу / Yuusha ni Narenakatta Ore wa Shoukurou ni Shigoto o Hajimemashita. (2013) | [ig:18](https://www.instagram.com/reel/DV0FqHhklb8/) | из видео: Юмористический ролик о том, что многие аниме в жанре исэкай/фансервис смотрят «ради сюжета», хотя весь сюжет состоит из откровенных сцен. |
 | Яйцо ангела / Tenshi no Tamago (1985) | [ig:7](https://www.instagram.com/reel/DZO47UsqHFm/) | из видео: Гость подкаста делится своим топом лучших аниме и выдающихся японских режиссёров. |
 
-## Мультфильм (48)
+## Мультфильм (49)
 
 | Название | Источник | Заметка |
 |---|---|---|
@@ -547,9 +589,10 @@
 | Мечты робота / Robot Dreams (2023) | [ig:197](https://www.instagram.com/p/DLEh5zcKa93/) | из карусели |
 | Мир будущего / World of Tomorrow (2015) | [tg:147](https://t.me/c/2117114565/147) |  |
 | Могучая девятка / The Legend of Vox Machina: The Mighty Nein (2025) | [tg:122](https://t.me/c/2117114565/122), [ig:36](https://www.instagram.com/reel/DQYn9N8jMbq/) |  |
+| Монстры-коммандос / Creature Commandos (2024) | [tg:194](https://t.me/c/2117114565/194) | tmdb=tv/219543 |
 | Они сбежали / Away (2019) | [ig:197](https://www.instagram.com/p/DLEh5zcKa93/) | из карусели |
 | Они: Легенда о Боге грома / ONI: Thunder God's Tale (2022) | [tg:2](https://t.me/c/2117114565/2) |  |
-| Остров забвения / Forgotten Island (2026) | [ig:148](https://www.instagram.com/p/DXY2ozrDFTl/) | из карусели |
+| Остров забвения / Forgotten Island (2026) | [ig:148](https://www.instagram.com/p/DXY2ozrDFTl/), [tg:200](https://t.me/c/2117114565/200) | из карусели; tmdb=movie/1465063 |
 | Отель с привидениями / Haunted Hotel (2025) | [ig:29](https://www.instagram.com/reel/DQOkx6fjIGe/) | Netflix |
 | Очень стрёмные дела / The Strange Chores (2019) | [ig:86](https://www.instagram.com/reel/DJMsON1ISCG/) | из видео |
 | Первобытный / Primal (2019) | [tg:2](https://t.me/c/2117114565/2) |  |
@@ -576,12 +619,13 @@
 | Четыре души койота / Kojot négy lelke (2023) | [ig:169](https://www.instagram.com/reel/DUNYJKDjYeV/) | из видео |
 | Энтергалактик / Entergalactic (2022) | [tg:2](https://t.me/c/2117114565/2) |  |
 
-## Документальное (7)
+## Документальное (8)
 
 | Название | Источник | Заметка |
 |---|---|---|
 | Light & Magic (2022) | [tg:135](https://t.me/c/2117114565/135) |  |
 | Будьте умнее с деньгами / Get Smart With Money (2022) | [ig:162](https://www.instagram.com/p/DVQfeObjffe/) | из карусели |
+| Дожить до 100: Секреты голубых зон / Live to 100: Secrets of the Blue Zones (2023) | [ig:212](https://www.instagram.com/reel/DFUrUQ0M-2Q/) | из видео: документальный мини-сериал Netflix |
 | Ешь богатых: Сага о GameStop / Eat the Rich: The GameStop Saga (2022) | [ig:162](https://www.instagram.com/p/DVQfeObjffe/) | из карусели |
 | Инсайдеры / Inside Job (2010) | [ig:162](https://www.instagram.com/p/DVQfeObjffe/) | из карусели |
 | Миллиардер под прикрытием / Undercover Billionaire (2019) | [ig:162](https://www.instagram.com/p/DVQfeObjffe/) | из карусели |
@@ -613,40 +657,12 @@
 
 Если помнишь, что там, напиши название.
 
-- [tg:156](https://t.me/c/2117114565/156) видео FASHION COBRA «Кино для свиданий: красивейшие фильмы, выпуск 10»
 - [tg:164](https://t.me/c/2117114565/164) ссылка share.google на ролик YouTube (недоступен)
 - [ig:5](https://www.instagram.com/reel/DZIwnX0zaJh/) подборка аниме про вторжение пришельцев
-- [ig:8](https://www.instagram.com/reel/DYKgeBzsexV/) 
-- [ig:15](https://www.instagram.com/reel/DWyO6OYCqn-/) самое ожидаемое фэнтези-аниме весны
-- [ig:20](https://www.instagram.com/reel/DU_UqnOAEfP/) топ-3 непопулярных аниме
 - [ig:66](https://www.instagram.com/reel/DJaUMksooI1/) блиц-рекомендации
-- [ig:74](https://www.instagram.com/reel/DLnb5PDM19j/) все новые аниме сезона
-- [ig:88](https://www.instagram.com/reel/DI1Y74LKAlB/) код 93176
-- [ig:99](https://www.instagram.com/reel/DHqMNhBR8M3/) 
-- [ig:100](https://www.instagram.com/reel/DH7ie35t1d6/) аниме MAPPA
-- [ig:104](https://www.instagram.com/reel/DG7eGi3NdpK/) три редкие аниме-рекомендации
-- [ig:105](https://www.instagram.com/reel/DGSIAJ0tsaf/) 
-- [ig:106](https://www.instagram.com/reel/DE4uFchCLYg/) 10 из 10 аниме
-- [ig:107](https://www.instagram.com/reel/DFCPCrOtykG/) 
-- [ig:112](https://www.instagram.com/reel/DAsH62hInRa/) код 260
-- [ig:113](https://www.instagram.com/reel/DDeMj-3oDt9/) 
-- [ig:116](https://www.instagram.com/reel/DEDHuMAv3Bg/) 
-- [ig:117](https://www.instagram.com/reel/DEM_o04IrfY/) топ-10 новых аниме 2024
-- [ig:133](https://www.instagram.com/reel/DdzC_u_K0HQ/) сериал «с вайбами Шерлока»: Лондон прошлого века, книжный магазин
-- [ig:160](https://www.instagram.com/reel/DSSx5zxjN1f/) видео про Уэса Андерсона
 - [ig:183](https://www.instagram.com/reel/DQ9YS5HCEQM/) 
 - [ig:189](https://www.instagram.com/reel/DPAFPemjDuj/) постапокалипсис + политический триллер
 - [ig:201](https://www.instagram.com/reel/DHILfCXN4qg/) 
 - [ig:203](https://www.instagram.com/reel/DI3mbu1twNg/) мультфильм
-- [ig:209](https://www.instagram.com/reel/DIJSe42sgUk/) новый фильм Netflix
-- [ig:212](https://www.instagram.com/reel/DFUrUQ0M-2Q/) 
-- [tg:183](https://t.me/c/2117114565/183) Ух ептыть, второй сезон хорош. Хороший привет THE GODFATHER: PART II. #охренител
 - [tg:186](https://t.me/c/2117114565/186) https://www.instagram.com/reel/DfCxKjcCAd9/?srtk=MXJ6ZTNiNmIyb2xpdQ==
 - [tg:187](https://t.me/c/2117114565/187) https://www.instagram.com/reel/DdaxhGsthT4/?exln=MXNnbTdxcmV6N3I1OA==
-- [tg:193](https://t.me/c/2117114565/193) https://www.instagram.com/reel/Dfr8Muaogyi/
-- [tg:194](https://t.me/c/2117114565/194) пост без текста
-- [tg:195](https://t.me/c/2117114565/195) https://www.instagram.com/reel/DcgWYklKH93/?jplx=MXE5eTNyZjQxZmV4aQ==
-- [tg:196](https://t.me/c/2117114565/196) Кажется, впервые за десять лет вижу постер к проекту Марвел, который действитель
-- [tg:198](https://t.me/c/2117114565/198) https://www.instagram.com/reel/Df-CRHnhexu/?bqrl=MTJkYXM1Y3gwcXY1Yw==
-- [tg:199](https://t.me/c/2117114565/199) 🔥 Цифровые #релизы даже не недели, а дня: 🔘"Обитель зла" - 3 ноября. 🔘"Праймтайм
-- [tg:200](https://t.me/c/2117114565/200) 🔥Цифровые релизы сегодняшнего дня: Мультфильм "Остров забвения" и фильмы "Тайный

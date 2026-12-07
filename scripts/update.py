@@ -1,21 +1,26 @@
-"""Daily update: pull new posts from the Telegram channel, work out which titles they
+"""Daily/periodic update: pull new posts from the Telegram channel, work out which titles they
 mention, add titles typed on the site, then rebuild the catalog.
 
 Runs on GitHub Actions (see .github/workflows/update.yml) and also works locally.
 Steps:
   1. new channel posts  -> lines in data/manual_titles.txt
-  2. titles typed on the site for unrecognised posts (Supabase) -> lines too
-  3. build_draft.py + enrich.py -> site/data/catalog.json
+  2. retry unrecognised posts (video, carousel, or failed AI text/photo posts)
+  3. titles typed on the site for unrecognised posts (Supabase) -> lines too
+  4. build_draft.py + enrich.py -> site/data/catalog.json
 """
-import asyncio, base64, json, re, ssl, datetime, urllib.request, urllib.parse, urllib.error
+import asyncio, base64, datetime, json, os, re, shutil, ssl, subprocess, sys, tempfile, time, urllib.request, urllib.parse, urllib.error
+from pathlib import Path
 from env import load_env, ROOT
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(line_buffering=True)
 
 env = load_env()
 DATA = ROOT / "data"
 SOURCES = DATA / "sources.json"
 MANUAL = DATA / "manual_titles.txt"
 CHANNEL_ID = 2117114565
-GEMINI_MODEL = {"name": env.get("GEMINI_MODEL") or ""}
+GEMINI_MODELS = [env["GEMINI_MODEL"]] if env.get("GEMINI_MODEL") else []
 
 try:
     import certifi
@@ -33,12 +38,64 @@ def http_json(url, data=None, headers=None, method=None, timeout=60):
         return json.loads(raw) if raw else None
 
 
+# ---------- video compression helper ----------
+
+VIDEO_LIMIT = 14_500_000     # Gemini inline limit (~20 MB base64 -> ~14.5 MB raw)
+TG_RAW_VIDEO_LIMIT = 60_000_000  # download up to 60 MB if ffmpeg can compress it
+
+
+def find_ffmpeg():
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return None
+
+
+def compress_video_bytes(data: bytes) -> bytes | None:
+    """Return video bytes under VIDEO_LIMIT, compressing with ffmpeg if needed, or None."""
+    if not data:
+        return None
+    if len(data) <= VIDEO_LIMIT:
+        return data
+    ffmpeg = find_ffmpeg()
+    if not ffmpeg:
+        return None
+    tmp = Path(tempfile.mkdtemp())
+    src = tmp / "in.mp4"
+    out = tmp / "out.mp4"
+    try:
+        src.write_bytes(data)
+        presets = [
+            ("scale='min(480,iw)':-2", "12", "30", "48k"),
+            ("scale='min(360,iw)':-2", "8", "34", "32k"),
+            ("scale='min(320,iw)':-2", "5", "38", "24k"),
+        ]
+        for vf, fps, crf, ab in presets:
+            cmd = [
+                ffmpeg, "-y", "-i", str(src),
+                "-vf", f"{vf},fps={fps}",
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", crf,
+                "-c:a", "aac", "-b:a", ab, "-ac", "1",
+                "-movflags", "+faststart",
+                str(out),
+            ]
+            res = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+            if res.returncode == 0 and out.exists() and out.stat().st_size <= VIDEO_LIMIT:
+                print(f"    видео сжато {len(data) / 1e6:.1f} → {out.stat().st_size / 1e6:.1f} МБ")
+                return out.read_bytes()
+        return None
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 # ---------- 1. reading the channel ----------
 
-VIDEO_LIMIT = 15_000_000  # Gemini принимает видео до ~20 МБ в одном запросе
-
 async def fetch_posts(last_id, ids=None):
-    """Return new posts (or the given post ids), albums merged: text, links, author, image/video bytes, comments."""
+    """Return new posts (or the given post ids), albums merged: text, links, author, images/video bytes, comments."""
     from telethon import TelegramClient
     from telethon.sessions import StringSession
     from telethon.tl.types import PeerChannel
@@ -49,32 +106,70 @@ async def fetch_posts(last_id, ids=None):
         raise SystemExit("Telegram-сессия недействительна: запусти scripts/telegram_login.py заново")
     channel = await client.get_entity(PeerChannel(CHANNEL_ID))
 
+    raw_limit = TG_RAW_VIDEO_LIMIT if find_ffmpeg() else VIDEO_LIMIT
     groups = {}
-    messages = (await client.get_messages(channel, ids=ids)) if ids else client.iter_messages(channel, min_id=last_id, reverse=True)
+
     if ids:
+        fetched = await client.get_messages(channel, ids=ids)
+        expanded = []
+        seen_ids = set()
+        for m in fetched:
+            if not m or m.id in seen_ids:
+                continue
+            if m.grouped_id:
+                near = await client.get_messages(channel, ids=list(range(max(1, m.id - 10), m.id + 11)))
+                for x in near:
+                    if x and x.grouped_id == m.grouped_id and x.id not in seen_ids:
+                        seen_ids.add(x.id)
+                        expanded.append(x)
+            else:
+                seen_ids.add(m.id)
+                expanded.append(m)
+
         async def _aiter(xs):
             for x in xs:
-                if x:
-                    yield x
-        messages = _aiter(messages)
+                yield x
+        messages = _aiter(expanded)
+    else:
+        messages = client.iter_messages(channel, min_id=last_id, reverse=True)
+
     async for m in messages:
         key = m.grouped_id or m.id
-        g = groups.setdefault(key, {"id": m.id, "date": m.date.date().isoformat(), "text": "", "links": [],
-                                    "from": None, "image": None, "video": None, "comments": [], "msg": m})
-        if g["video"] is None and (m.video or m.gif) and (getattr(m.file, "size", 0) or 0) <= VIDEO_LIMIT:
-            try:
-                g["video"] = await client.download_media(m, bytes)
-            except Exception:
-                pass
-        if m.message and not g["text"]:
-            g["text"] = m.message
+        g = groups.setdefault(key, {
+            "id": m.id, "all_ids": [], "date": m.date.date().isoformat(), "text": "", "links": [],
+            "from": None, "image": None, "images": [], "video": None, "video_too_big": False,
+            "comments": [],
+        })
+        g["all_ids"].append(m.id)
+        if m.id < g["id"]:
+            g["id"] = m.id
+        if g["video"] is None and (m.video or m.gif):
+            size = getattr(m.file, "size", 0) or 0
+            if size <= raw_limit:
+                try:
+                    raw = await client.download_media(m, bytes)
+                    compressed = compress_video_bytes(raw)
+                    if compressed:
+                        g["video"] = compressed
+                    elif raw:
+                        g["video_too_big"] = True
+                except Exception:
+                    pass
+            else:
+                g["video_too_big"] = True
+        if m.message:
+            g["text"] = (g["text"] + "\n" + m.message).strip() if g["text"] else m.message
         for ent, txt in (m.get_entities_text() or []):
             url = getattr(ent, "url", None) or (txt if txt.startswith("http") else None)
-            if url:
+            if url and url not in g["links"]:
                 g["links"].append(url)
-        if g["image"] is None and (m.photo or m.video or m.document):
+        if len(g["images"]) < 10 and (m.photo or (m.video and g["video"] is None) or m.document):
             try:
-                g["image"] = await client.download_media(m, bytes, thumb=-1)
+                img = await client.download_media(m, bytes, thumb=-1 if not m.photo else None)
+                if img:
+                    g["images"].append(img)
+                    if g["image"] is None:
+                        g["image"] = img
             except Exception:
                 pass
         if m.fwd_from and not g["from"]:
@@ -93,10 +188,7 @@ async def fetch_posts(last_id, ids=None):
                 except Exception:
                     pass  # source channel has no comments or they are closed
     await client.disconnect()
-    posts = list(groups.values())
-    for p in posts:
-        p.pop("msg")
-    return posts
+    return list(groups.values())
 
 
 def instagram_author(url):
@@ -113,15 +205,18 @@ def instagram_author(url):
 # ---------- 2. working out titles ----------
 
 PROMPT = """Ты помогаешь вести каталог рекомендаций фильмов, сериалов и аниме.
-Ниже пост из Telegram-канала (текст, ссылки, иногда картинка и комментарии под оригинальным постом).
-Определи, какие тайтлы в нём рекомендуют или обсуждают. Новости о наградах тоже считаются: добавь упомянутый тайтл.
+Ниже пост из Telegram-канала (текст, ссылки, иногда картинки/видео и комментарии под оригинальным постом).
+Определи, какие тайтлы в нём рекомендуют или обсуждают. Новости о наградах и цифровых релизах тоже считаются: добавь упомянутый тайтл.
 Если пост вообще не про кино — верни пустой список.
 
 Ответь строго JSON:
-{"titles": [{"title_ru": "...", "title_orig": "оригинальное или английское название", "year": 2024,
-             "type": "F|S|A|C|D", "confidence": "+|?"}]}
-type: F фильм, S сериал, A аниме, C мультфильм/мультсериал, D документальное.
-confidence "?" — если угадываешь. year — null, если не уверен.
+{"titles": [{"title_ru": "...", "title_orig": "официальное английское или оригинальное название", "year": 2024,
+             "type": "F|S|A|C|D", "confidence": "+|?", "note": "опционально: например '2 сезон'"}]}
+Правила:
+- type: F фильм, S сериал, A аниме, C мультфильм/мультсериал, D документальное.
+- confidence: "+" если уверен, "?" если угадываешь. year — целое число или null, если не уверен.
+- НЕ дописывай год в скобках внутрь title_ru или title_orig (год пиши только в поле year).
+- Для аниме и сериалов в title_orig пиши официальное английское название для поиска на TMDB (например "Kaiju No. 8", "Heavenly Delusion"), БЕЗ приписок "2nd Season", "Season 2", "Part 2" — номер сезона укажи в поле note.
 
 Пост от: <<AUTHOR>>
 Текст:
@@ -131,71 +226,93 @@ confidence "?" — если угадываешь. year — null, если не �
 Комментарии под оригинальным постом:
 <<COMMENTS>>"""
 
-def pick_model(force=False):
-    """Newest Flash model available to the key (Google retires old ones from time to time)."""
-    if GEMINI_MODEL["name"] and not force:
-        return GEMINI_MODEL["name"]
+
+def pick_models(force=False):
+    """Ordered list of Flash models available to the key (full Flash newest->oldest, then Lite as fallback)."""
+    global GEMINI_MODELS
+    if GEMINI_MODELS and not force:
+        return GEMINI_MODELS
     try:
         res = http_json(f"https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key={env['GEMINI_KEY']}")
         names = [m["name"].replace("models/", "") for m in res.get("models", [])
                  if "generateContent" in m.get("supportedGenerationMethods", [])]
-        flash = [n for n in names if "flash" in n and not re.search(r"lite|preview|exp|image|tts|live|audio|thinking", n)]
+        flash = [n for n in names if "flash" in n and not re.search(r"preview|exp|image|tts|live|audio|thinking", n)]
         ver = lambda n: float((re.search(r"gemini-(\d+(?:\.\d+)?)", n) or [0, 0])[1])
-        GEMINI_MODEL["name"] = max(flash, key=ver) if flash else "gemini-flash-latest"
+        flash.sort(key=lambda n: ("lite" in n, -ver(n)))
+        GEMINI_MODELS = flash[:4]
     except Exception:
-        GEMINI_MODEL["name"] = "gemini-flash-latest"
-    print(f"  модель Gemini: {GEMINI_MODEL['name']}")
-    return GEMINI_MODEL["name"]
+        GEMINI_MODELS = []
+    if not GEMINI_MODELS:
+        GEMINI_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
+    print(f"  модели Gemini: {', '.join(GEMINI_MODELS)}")
+    return GEMINI_MODELS
+
 
 def ask_gemini(post):
     prompt = (PROMPT.replace("<<AUTHOR>>", post["from"] or "автор канала")
               .replace("<<TEXT>>", post["text"] or "(без текста)")
               .replace("<<LINKS>>", ", ".join(post["links"]) or "нет")
               .replace("<<COMMENTS>>", "\n".join(post["comments"][:20]) or "нет"))
-    if post.get("video"):
-        prompt += "\n\nК посту приложено видео: посмотри его целиком и послушай звук — названия часто звучат голосом или показаны на экране."
     parts = [{"text": prompt}]
-    if post.get("video"):
+    has_video = bool(post.get("video"))
+    if has_video:
+        parts[0]["text"] += "\n\nК посту приложено видео: посмотри его целиком и послушай звук — названия часто звучат голосом или показаны на экране."
         parts.append({"inline_data": {"mime_type": "video/mp4", "data": base64.b64encode(post["video"]).decode()}})
     elif post.get("images"):
-        parts[0]["text"] += "\n\nК посту приложены все картинки карусели — прочитай названия на каждой (постеры, подписи, списки)."
-        parts += [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(img).decode()}} for img in post["images"]]
-    elif post["image"]:
+        if len(post["images"]) > 1:
+            parts[0]["text"] += "\n\nК посту приложено несколько картинок — прочитай названия на каждой (постеры, подписи, списки)."
+        parts += [{"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(img).decode()}} for img in post["images"][:10]]
+    elif post.get("image"):
         parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(post["image"]).decode()}})
+
     body = {"contents": [{"parts": parts}], "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
-    import time
-    repicked = False
-    for attempt in range(5):
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{pick_model(repicked and attempt == 0)}:generateContent?key={env['GEMINI_KEY']}"
-        try:
-            res = http_json(url, body, timeout=180)
-            break
-        except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 503) and attempt < 4:
-                wait = int(e.headers.get("Retry-After") or 0) or [15, 30, 60, 60][attempt]
-                print(f"    Gemini занят ({e.code}), жду {wait} с")
-                time.sleep(wait)
-                continue
-            if e.code in (400, 404) and not repicked:  # model retired — pick another one
-                repicked = True
-                pick_model(True)
-                continue
-            raise
-        except (TimeoutError, urllib.error.URLError) as e:
-            if attempt < 4:
-                print(f"    Gemini не ответил вовремя ({e}), пробую ещё раз")
-                time.sleep(10)
-                continue
-            raise
-    text = res["candidates"][0]["content"]["parts"][0]["text"]
-    return json.loads(text).get("titles", [])
+    timeout = 150 if has_video else 60
+    models = list(pick_models())
+    last_err = None
+
+    for model in models:
+        for attempt in range(2):
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={env['GEMINI_KEY']}"
+            try:
+                res = http_json(url, body, timeout=timeout)
+                text = res["candidates"][0]["content"]["parts"][0]["text"]
+                return json.loads(text).get("titles", [])
+            except urllib.error.HTTPError as e:
+                last_err = e
+                if e.code in (429, 500, 503):
+                    if attempt == 0:
+                        wait = min(int(e.headers.get("Retry-After") or 0) or 8, 20)
+                        print(f"    {model} занят ({e.code}), жду {wait} с")
+                        time.sleep(wait)
+                        continue
+                    print(f"    {model} недоступен ({e.code}), пробую запасную модель")
+                    if model in GEMINI_MODELS:
+                        GEMINI_MODELS.append(GEMINI_MODELS.pop(GEMINI_MODELS.index(model)))
+                    break
+                if e.code in (400, 404):
+                    print(f"    {model} вернул {e.code}, пропускаю")
+                    if model in GEMINI_MODELS:
+                        GEMINI_MODELS.remove(model)
+                    break
+                raise
+            except (TimeoutError, urllib.error.URLError) as e:
+                last_err = e
+                if attempt == 0:
+                    print(f"    {model} не ответил вовремя, пробую ещё раз")
+                    time.sleep(5)
+                    continue
+                print(f"    {model} снова таймаут, пробую запасную модель")
+                if model in GEMINI_MODELS:
+                    GEMINI_MODELS.append(GEMINI_MODELS.pop(GEMINI_MODELS.index(model)))
+                break
+    raise last_err or RuntimeError("Ни одна модель Gemini не ответила")
+
 
 VIDEO_NOISE = r"official|officiel|trailer|teaser|clip|promo|season|сезон|официальн|трейлер|тизер|русский|дубляж|netflix|prime video|apple tv|hbo|max|disney|hulu|crunchyroll|4k|hd"
 
 def clean_video_title(title):
     """'The Rings of Power - Season 3 Official Trailer | Prime Video' -> 'The Rings of Power'"""
     parts = [x.strip() for x in re.split(r"\s+[|—–-]\s+|\s*\|\s*", title) if x.strip()]
-    # the title is the first part, unless the video starts with something like "Official Trailer: …"
     name = parts[0] if parts else title
     if re.match(r"(official|trailer|teaser|трейлер|тизер)\b", name, flags=re.I) and len(parts) > 1:
         name = parts[1]
@@ -224,7 +341,6 @@ def guess_without_ai(post):
                 out.append({"title_ru": t, "title_orig": t, "year": None, "type": "?", "confidence": "?"})
     text = re.sub(r"https?://\S+", "", post["text"] or "").strip()
     lines = [l.strip(" •-—\t") for l in text.splitlines() if l.strip()]
-    # a short post with just a name or a short list of names
     if lines and len(text) <= 120 and all(len(l) <= 50 and not l.startswith("#") for l in lines):
         out += [{"title_ru": l, "title_orig": l, "year": None, "type": "?", "confidence": "?"} for l in lines]
     return out
@@ -234,12 +350,23 @@ def candidates(post):
     names = re.findall(r"«([^»]{2,60})»", post["text"] or "")
     return list(dict.fromkeys(names))[:5]
 
+def strip_year_suffix(name):
+    """'Karōshi (2027)' -> ('Karōshi', 2027)"""
+    s = str(name or "").replace("|", "/").replace("\n", " ").strip()
+    m = re.search(r"\s*\(((?:19|20)\d{2})\)\s*$", s)
+    if m:
+        return s[:m.start()].strip(), int(m.group(1))
+    return s, None
+
 def to_line(src, t, note=""):
-    clean = lambda s: str(s or "").replace("|", "/").replace("\n", " ").strip()
-    year = t.get("year") if isinstance(t.get("year"), int) else ""
+    ru, y1 = strip_year_suffix(t.get("title_ru"))
+    orig, y2 = strip_year_suffix(t.get("title_orig"))
+    year = t.get("year") if isinstance(t.get("year"), int) else (y1 or y2 or "")
     typ = t.get("type") if t.get("type") in ("F", "S", "A", "C", "D") else "?"
     conf = "+" if t.get("confidence") == "+" else "?"
-    return f"{src}|{clean(t.get('title_ru'))}|{clean(t.get('title_orig'))}|{year}|{typ}|{conf}|{clean(note)}"
+    extra = str(t.get("note") or "").replace("|", "/").replace("\n", " ").strip()
+    full_note = "; ".join(filter(None, [extra, str(note or "").replace("|", "/").replace("\n", " ").strip()]))
+    return f"{src}|{ru}|{orig}|{year}|{typ}|{conf}|{full_note}"
 
 
 # ---------- 3. titles typed on the site ----------
@@ -337,28 +464,49 @@ def added_on_site():
     return lines
 
 
-# ---------- 4. second chance for unrecognised posts: watch the video ----------
+# ---------- 4. second chance for unrecognised posts ----------
 
-RETRY_PER_RUN = 10
+RETRY_PER_RUN = 15
 
 def download_video(url):
-    """Reel / YouTube video via yt-dlp, or None (Instagram sometimes blocks servers)."""
-    import tempfile, os
+    """Reel / YouTube video via yt-dlp -> (bytes|None, fail_reason|None)."""
     try:
         import yt_dlp
     except ImportError:
-        return None
-    path = os.path.join(tempfile.mkdtemp(), "v.mp4")
-    opts = {"format": "b[ext=mp4][filesize<15M]/b[ext=mp4]/b", "outtmpl": path, "quiet": True,
-            "no_warnings": True, "noprogress": True}
+        return None, "без видео"
+    tmp = Path(tempfile.mkdtemp())
+    path = tmp / "v.mp4"
+    ffmpeg = find_ffmpeg()
+    opts = {
+        "format": "b[ext=mp4][filesize<14M]/b[ext=mp4]/bv*[height<=720][ext=mp4]+ba[ext=m4a]/b",
+        "outtmpl": str(path),
+        "quiet": True,
+        "no_warnings": True,
+        "noprogress": True,
+        "merge_output_format": "mp4",
+    }
+    if ffmpeg:
+        opts["ffmpeg_location"] = ffmpeg
     try:
         with yt_dlp.YoutubeDL(opts) as y:
             y.download([url])
-        data = open(path, "rb").read()
-        return data if len(data) <= VIDEO_LIMIT else None
+        if not path.exists():
+            return None, "без видео"
+        raw = path.read_bytes()
+        data = compress_video_bytes(raw)
+        if not data:
+            return None, "большое"
+        return data, None
     except Exception as e:
-        print(f"    не удалось скачать видео: {str(e)[:120]}")
-        return None
+        msg = str(e)
+        print(f"    не удалось скачать видео: {msg[:120]}")
+        if "isn't available to everyone" in msg:
+            return None, "недоступно"
+        if "instagram.com" in url and any(k in msg.lower() for k in ("login", "cookies", "rate-limit", "empty media", "403", "429")):
+            return None, "ig_blocked"
+        return None, "без видео"
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 def download_carousel(url, limit=10):
     """All photos of an Instagram carousel post (yt-dlp can list them without logging in)."""
@@ -397,7 +545,7 @@ def replace_unknown(src, new_lines):
     MANUAL.write_text("\n".join(out) + "\n", encoding="utf-8")
 
 def retry_unknown(sources):
-    """Unrecognised posts and reels get one more look — with the video itself. A few per run."""
+    """Unrecognised posts get another look — with video, carousel, or full text+photos if AI failed earlier."""
     if not env.get("GEMINI_KEY"):
         return
     catalog_path = ROOT / "site" / "data" / "catalog.json"
@@ -408,42 +556,64 @@ def retry_unknown(sources):
             if u["src"] not in tried and u["src"].split(":")[0] in ("tg", "ig")][:RETRY_PER_RUN]
     if not todo:
         return
-    print(f"Повторный разбор с видео: {len(todo)}")
+    print(f"Повторный разбор: {len(todo)}")
     tg_ids = [int(u["src"].split(":")[1]) for u in todo if u["src"].startswith("tg:")]
-    tg_posts = {p["id"]: p for p in asyncio.run(fetch_posts(0, ids=tg_ids))} if tg_ids and env.get("TELEGRAM_SESSION") else {}
+    tg_posts = {}
+    if tg_ids and env.get("TELEGRAM_SESSION"):
+        for p in asyncio.run(fetch_posts(0, ids=tg_ids)):
+            for pid in p.get("all_ids", [p["id"]]):
+                tg_posts[pid] = p
+
     for u in todo:
         kind, num = u["src"].split(":")
+        fail_reason = None
         if kind == "tg":
             post = tg_posts.get(int(num))
             if not post:
                 tried[u["src"]] = "нет поста"; continue
-            if not post.get("video"):  # maybe the post links to a reel / YouTube video
+            if not post.get("video"):
                 link = next((l for l in post["links"] if re.search(r"instagram\.com/(reel|p)/|youtu", l)), None)
-                post["video"] = download_video(link) if link else None
+                if link:
+                    post["video"], fail_reason = download_video(link)
+                    if not post["video"] and "instagram.com/p/" in link:
+                        post["images"] = download_carousel(link) or post.get("images") or []
+                elif post.get("video_too_big"):
+                    fail_reason = "большое"
         else:
             meta = sources["instagram"][int(num)]
-            post = {"id": num, "text": meta.get("caption", ""), "links": [u["url"]], "from": "@" + meta["author"] if meta.get("author") else None,
-                    "image": None, "comments": [], "video": download_video(u["url"])}
-        if not post.get("video"):
-            url = u["url"] if kind == "ig" else next((l for l in post["links"] if "instagram.com/p/" in l), None)
-            post["images"] = download_carousel(url) if url and "instagram.com/p/" in url else []
-            if not post["images"]:
-                tried[u["src"]] = "без видео"
-                print(f"  {u['src']}: видео недоступно")
-                continue
-            print(f"  {u['src']}: карусель из {len(post['images'])} картинок")
+            vid, fail_reason = download_video(u["url"])
+            post = {"id": num, "text": meta.get("caption", ""), "links": [u["url"]],
+                    "from": "@" + meta["author"] if meta.get("author") else None,
+                    "image": None, "images": [], "comments": [], "video": vid}
+            if not post["video"] and "instagram.com/p/" in u["url"]:
+                post["images"] = download_carousel(u["url"])
+
+        # Decide whether we actually have anything meaningful to show Gemini
+        has_media = bool(post.get("video") or post.get("images") or post.get("image"))
+        plain_text = re.sub(r"https?://\S+", "", post.get("text") or "").strip()
+        has_text = bool(plain_text or post.get("comments"))
+        if not has_media and not has_text:
+            tried[u["src"]] = fail_reason or "без видео"
+            print(f"  {u['src']}: {tried[u['src']]}")
+            continue
+        if kind == "ig" and not has_media:
+            tried[u["src"]] = fail_reason or "без видео"
+            print(f"  {u['src']}: {tried[u['src']]}")
+            continue
+
         try:
-            import time; time.sleep(6)
+            time.sleep(4)
             titles = [t for t in ask_gemini(post) if t.get("title_ru") or t.get("title_orig")]
         except Exception as e:
             print(f"  {u['src']}: ИИ не ответил ({str(e)[:100]})")
             continue  # not marked as tried — next run will try again
         tried[u["src"]] = datetime.date.today().isoformat()
         if titles:
-            replace_unknown(u["src"], [to_line(u["src"], t, "из видео") for t in titles])
+            tag = "из видео" if post.get("video") else "из карусели" if len(post.get("images") or []) > 1 else ""
+            replace_unknown(u["src"], [to_line(u["src"], t, tag) for t in titles])
             print(f"  {u['src']}: " + ", ".join(t.get("title_ru") or t.get("title_orig") for t in titles))
         else:
-            print(f"  {u['src']}: в видео названий не нашлось")
+            print(f"  {u['src']}: названий не нашлось")
 
 
 # ---------- main ----------
@@ -462,11 +632,22 @@ def main():
                 if author:
                     p["from"] = "@" + author
             sources["telegram"][str(p["id"])] = {"date": p["date"], "from": p["from"]}
+            # If the post is just a link to an IG reel / YouTube video, try downloading it right away
+            if env.get("GEMINI_KEY") and not p.get("video") and not p.get("images"):
+                link = next((l for l in p["links"] if re.search(r"instagram\.com/(reel|p)/|youtu", l)), None)
+                if link:
+                    vid, _ = download_video(link)
+                    if vid:
+                        p["video"] = vid
+                    elif "instagram.com/p/" in link:
+                        p["images"] = download_carousel(link)
+            ai_ok = True
             try:
                 if env.get("GEMINI_KEY") and p is not posts[0]:
-                    import time; time.sleep(6)  # free tier: a few requests per minute
+                    time.sleep(4)
                 titles = ask_gemini(p) if env.get("GEMINI_KEY") else guess_without_ai(p)
             except Exception as e:
+                ai_ok = False
                 print(f"  пост {p['id']}: ИИ не ответил ({e}), пробую простые правила")
                 titles = guess_without_ai(p)
             src = f"tg:{p['id']}"
@@ -479,9 +660,9 @@ def main():
                 if hints:
                     snippet += " — возможно: " + ", ".join(f"«{h}»" for h in hints)
                 new_lines.append(f"{src}|!unknown|||||{snippet.replace('|', '/')}")
-                print(f"  {src}: не распознан")
+                print(f"  {src}: не распознан" + (" (повторим на следующем запуске)" if not ai_ok else ""))
         if posts:
-            sources["last_tg_id"] = max(p["id"] for p in posts)
+            sources["last_tg_id"] = max(max(p.get("all_ids", [p["id"]])) for p in posts)
     else:
         print("TELEGRAM_SESSION не задан — канал не читаю")
 

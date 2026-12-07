@@ -69,7 +69,16 @@ def tmdb(path, **params):
 # ---------- matching ----------
 
 def norm(s):
-    return re.sub(r"[^\w]+", " ", (s or "").lower()).strip()
+    return re.sub(r"[^\w]+", " ", (s or "").lower().replace("ё", "е")).strip()
+
+def compact(s):
+    return norm(s).replace(" ", "")
+
+def clean_query(s):
+    """Strip '(2027)' or trailing season markers for broader TMDB lookup."""
+    s = re.sub(r"\s*\((?:19|20)\d{2}\)\s*", " ", s or "").strip()
+    s = re.sub(r"\s*(?:\d+(?:st|nd|rd|th)?\s+season|season\s+\d+|part\s+\d+|сезон\s+\d+|\d+\s*сезон)\s*$", "", s, flags=re.I).strip(" :-–—")
+    return s
 
 def is_latin(s):
     return bool(re.search(r"[a-zA-Z]", s or "")) and not re.search(r"[а-яА-Я]", s or "")
@@ -79,16 +88,34 @@ def year_ok(result, item):
     return not item["year"] or not date[:4].isdigit() or abs(int(date[:4]) - item["year"]) <= 1
 
 
-def score(result, item):
-    names = {norm(result.get(k)) for k in ("title", "name", "original_title", "original_name")}
-    want = {norm(item["title_orig"]), norm(item["title_ru"])} - {""}
+def score(result, item, extra_names=()):
+    raw_names = [result.get(k) for k in ("title", "name", "original_title", "original_name")]
+    names = {norm(x) for x in raw_names if x}
+    names_c = {compact(x) for x in raw_names if x}
+    raw_want = [item["title_orig"], item["title_ru"], clean_query(item["title_orig"]), clean_query(item["title_ru"]), *extra_names]
+    want = {norm(x) for x in raw_want if x} - {""}
+    want_c = {compact(x) for x in raw_want if x and len(compact(x)) >= 5}
     s = 0.0
-    if names & want:
+    if (names & want) or (names_c & want_c):
         s += 10
     elif any(len(w) >= 8 and w in n for w in want for n in names if n) and year_ok(result, item):
         s += 6  # the post gives a short form of the full title: "The Rings of Power" in "The Lord of the Rings: The Rings of Power"
     elif any(w and (w in n or n in w) for w in want for n in names if n):
         s += 4
+    else:
+        # word-overlap match (helpful for slightly different Russian translations)
+        for w in want:
+            ww = set(w.split())
+            if len(ww) < 2:
+                continue
+            for n in names:
+                nw = set(n.split())
+                if nw and len(ww & nw) / max(len(ww), len(nw)) >= 0.65:
+                    s += 5
+                    break
+            else:
+                continue
+            break
     date = result.get("release_date") or result.get("first_air_date") or ""
     if item["year"] and date[:4].isdigit():
         diff = abs(int(date[:4]) - item["year"])
@@ -99,25 +126,86 @@ def score(result, item):
     s += min(result.get("popularity", 0), 100) / 50
     return s
 
+def shikimori_aliases(item):
+    """Look up an anime on Shikimori to get its Japanese (kanji/kana) & Russian/English names for TMDB matching."""
+    q_raw = clean_query(item["title_orig"] if item["title_orig"] and not item["title_orig"].startswith("kp:") else item["title_ru"])
+    if not q_raw:
+        return []
+    for host in ("https://shikimori.one", "https://shikimori.io"):
+        res = fetch(f"{host}/api/animes?search={urllib.parse.quote(q_raw)}&limit=5")
+        if res is None:
+            continue
+        if not res:
+            return []
+        best = None
+        for r in res:
+            y = (r.get("aired_on") or "")[:4]
+            if item["year"] and y.isdigit() and abs(int(y) - item["year"]) > 2:
+                continue
+            best = r
+            break
+        best = best or res[0]
+        det = fetch(f"{host}/api/animes/{best['id']}") or {}
+        aliases = []
+        for k in ("english", "japanese", "synonyms"):
+            val = det.get(k)
+            if isinstance(val, list):
+                aliases += [x for x in val if x]
+            elif isinstance(val, str) and val:
+                aliases.append(val)
+        for k in ("name", "russian"):
+            if best.get(k):
+                aliases.append(best[k])
+        return list(dict.fromkeys(aliases))
+    return []
+
 def find_tmdb(item):
     """Return (media, id) for the best TMDB match, or None."""
+    # Extract inline year like "Karōshi (2027)" if item["year"] is missing
+    if not item["year"]:
+        m = re.search(r"\(((?:19|20)\d{2})\)", f"{item['title_ru']} {item['title_orig']}")
+        if m:
+            item["year"] = int(m.group(1))
     queries = []
     if item["title_orig"] and not item["title_orig"].startswith("kp:"):
-        queries.append((item["title_orig"], "en-US"))
+        c_orig = clean_query(item["title_orig"])
+        queries.append((c_orig, "en-US"))
+        if ":" in c_orig:
+            queries.append((c_orig.split(":", 1)[0].strip(), "en-US"))
     if item["title_ru"] and item["title_ru"] != item["title_orig"]:
-        queries.append((item["title_ru"], "ru-RU"))
-    best, best_score = None, 0
-    for query, lang in queries:
-        res = tmdb("/search/multi", query=query, language=lang, include_adult="false") or {}
-        for r in res.get("results", [])[:8]:
-            if r.get("media_type") not in ("movie", "tv"):
+        queries.append((clean_query(item["title_ru"]), "ru-RU"))
+
+    def search_pass(q_list, extra_names=()):
+        best, best_score = None, 0
+        seen_q = set()
+        for query, lang in q_list:
+            if not query or (query, lang) in seen_q:
                 continue
-            s = score(r, item)
-            if s > best_score:
-                best, best_score = r, s
-        if best_score >= 14:
-            break
-    return (best["media_type"], best["id"]) if best and best_score >= 7 else None
+            seen_q.add((query, lang))
+            res = tmdb("/search/multi", query=query, language=lang, include_adult="false") or {}
+            for r in res.get("results", [])[:8]:
+                if r.get("media_type") not in ("movie", "tv"):
+                    continue
+                s = score(r, item, extra_names)
+                if s > best_score:
+                    best, best_score = r, s
+            if best_score >= 14:
+                break
+        return best, best_score
+
+    best, best_score = search_pass(queries)
+    if best and best_score >= 7:
+        return (best["media_type"], best["id"])
+
+    # Fallback for anime: romaji titles often don't match TMDB's English/kanji names directly — ask Shikimori for aliases
+    if item["type"] == "Аниме":
+        aliases = shikimori_aliases(item)
+        if aliases:
+            q2 = [(clean_query(a), "en-US") for a in aliases[:4]]
+            b2, s2 = search_pass(q2, extra_names=aliases)
+            if b2 and s2 >= 7:
+                return (b2["media_type"], b2["id"])
+    return None
 
 def kp_lookup(kp_id):
     if not KP:
@@ -407,7 +495,8 @@ def keep_previous(e, prev_by_id, prev_by_draft):
 
 def main():
     draft = json.loads((DATA / "draft.json").read_text(encoding="utf-8"))
-    prev_items = json.loads(OUT.read_text(encoding="utf-8")).get("items", []) if OUT.exists() else []
+    prev_catalog = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    prev_items = prev_catalog.get("items", [])
     prev_by_id = {p["id"]: p for p in prev_items}
     prev_by_draft = {tuple(d): p for p in prev_items for d in p.get("draft", [])}
     items, by_id = [], {}
@@ -432,7 +521,12 @@ def main():
     for e in items:
         e.pop("genre_ids", None)
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    catalog = {"updated": datetime.datetime.now().isoformat(timespec="minutes"), "enriched": bool(TMDB),
+    unchanged = (prev_catalog.get("items") == items and prev_catalog.get("unknown") == draft["unknown"]
+                 and prev_catalog.get("enriched") == bool(TMDB))
+    if unchanged and OUT.exists():
+        print(f"{len(items)} titles — без изменений (found on TMDB: {sum(1 for e in items if e['matched'])})")
+        return
+    catalog = {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes").replace("+00:00", "Z"), "enriched": bool(TMDB),
                "items": items, "unknown": draft["unknown"]}
     OUT.write_text(json.dumps(catalog, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     matched = sum(1 for e in items if e["matched"])

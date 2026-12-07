@@ -630,7 +630,10 @@
     }, 15000);
   }
   function showUpdated() {
-    if (catalog.updated) $("#updated").textContent = "обновлено " + new Date(catalog.updated).toLocaleDateString("ru-RU", { day: "numeric", month: "long" });
+    if (catalog.updated) {
+      const d = new Date(catalog.updated);
+      $("#updated").textContent = "обновлено " + d.toLocaleString("ru-RU", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+    }
   }
 
   // ---------- unrecognised posts ----------

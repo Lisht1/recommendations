@@ -1544,7 +1544,11 @@
    "type": "Аниме",
    "confidence": "high",
    "kp_id": null,
-   "notes": [],
+   "notes": [
+    "2 сезон",
+    "из видео",
+    "из видео: топ-10 аниме 2024"
+   ],
    "sources": [
     {
      "src": "tg:68",
@@ -1554,10 +1558,24 @@
      "via": "Telegram"
     },
     {
+     "src": "ig:74",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
+     "from": "@artgutkowski",
+     "via": "Instagram"
+    },
+    {
      "src": "ig:102",
      "date": null,
      "url": "https://www.instagram.com/reel/DHv5mSGIBCF/",
      "from": "Instagram: anime"
+    },
+    {
+     "src": "ig:117",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
+     "from": "@viktorgutman_",
+     "via": "Instagram"
     },
     {
      "src": "ig:125",
@@ -1846,7 +1864,9 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
-    "из топ-25 коротких аниме"
+    "из топ-25 коротких аниме",
+    "из видео: 10 из 10 аниме",
+    "из видео"
    ],
    "sources": [
     {
@@ -1861,6 +1881,20 @@
      "date": null,
      "url": "https://www.instagram.com/reel/DP3V9IEDeKd/",
      "from": "@bychkova.by",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:106",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DE4uFchCLYg/",
+     "from": "@sakyta_tt",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:113",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DDeMj-3oDt9/",
+     "from": "@rula1337",
      "via": "Instagram"
     }
    ]
@@ -2000,7 +2034,8 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
-    "из топ-25 коротких аниме"
+    "из топ-25 коротких аниме",
+    "из видео: топ-3 непопулярных аниме"
    ],
    "sources": [
     {
@@ -2009,6 +2044,13 @@
      "url": "https://t.me/c/2117114565/75",
      "from": "Паша Калинин",
      "via": "Telegram"
+    },
+    {
+     "src": "ig:20",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DU_UqnOAEfP/",
+     "from": "@olesyapugster",
+     "via": "Instagram"
     }
    ]
   },
@@ -2080,7 +2122,8 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
-    "из топ-25 коротких аниме"
+    "из топ-25 коротких аниме",
+    "из видео: топ-10 аниме 2024"
    ],
    "sources": [
     {
@@ -2089,6 +2132,13 @@
      "url": "https://t.me/c/2117114565/76",
      "from": "Паша Калинин",
      "via": "Telegram"
+    },
+    {
+     "src": "ig:117",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
+     "from": "@viktorgutman_",
+     "via": "Instagram"
     }
    ]
   },
@@ -3003,7 +3053,8 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
-    "из видео"
+    "из видео",
+    "из видео: топ-10 аниме 2024"
    ],
    "sources": [
     {
@@ -3018,6 +3069,13 @@
      "date": null,
      "url": "https://www.instagram.com/reel/DIwVS9uITR0/",
      "from": "@uchmanenews",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:117",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
+     "from": "@viktorgutman_",
      "via": "Instagram"
     },
     {
@@ -3085,7 +3143,9 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
-    "из видео"
+    "из видео",
+    "2 сезон",
+    "из видео: топ-10 аниме 2024"
    ],
    "sources": [
     {
@@ -3094,6 +3154,20 @@
      "url": "https://t.me/c/2117114565/127",
      "from": "Свои посты",
      "via": "Telegram"
+    },
+    {
+     "src": "ig:74",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
+     "from": "@artgutkowski",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:117",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
+     "from": "@viktorgutman_",
+     "via": "Instagram"
     },
     {
      "src": "ig:131",
@@ -3194,7 +3268,8 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
-    "из видео"
+    "из видео",
+    "из видео: топ-3 непопулярных аниме"
    ],
    "sources": [
     {
@@ -3203,6 +3278,13 @@
      "url": "https://t.me/c/2117114565/127",
      "from": "Свои посты",
      "via": "Telegram"
+    },
+    {
+     "src": "ig:20",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DU_UqnOAEfP/",
+     "from": "@olesyapugster",
+     "via": "Instagram"
     }
    ]
   },
@@ -4407,6 +4489,86 @@
    ]
   },
   {
+   "title_ru": "Клетка",
+   "title_orig": "The Cell",
+   "year": 2000,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "Кино для свиданий: красивейшие фильмы"
+   ],
+   "sources": [
+    {
+     "src": "tg:156",
+     "date": "2026-04-18",
+     "url": "https://t.me/c/2117114565/156",
+     "from": "FASHION COBRA",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Герой",
+   "title_orig": "Hero",
+   "year": 2002,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "Кино для свиданий: красивейшие фильмы"
+   ],
+   "sources": [
+    {
+     "src": "tg:156",
+     "date": "2026-04-18",
+     "url": "https://t.me/c/2117114565/156",
+     "from": "FASHION COBRA",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Как поймать монстра",
+   "title_orig": "Lost River",
+   "year": 2014,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "Кино для свиданий: красивейшие фильмы"
+   ],
+   "sources": [
+    {
+     "src": "tg:156",
+     "date": "2026-04-18",
+     "url": "https://t.me/c/2117114565/156",
+     "from": "FASHION COBRA",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Аллея кошмаров",
+   "title_orig": "Nightmare Alley",
+   "year": 2021,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "Кино для свиданий: красивейшие фильмы"
+   ],
+   "sources": [
+    {
+     "src": "tg:156",
+     "date": "2026-04-18",
+     "url": "https://t.me/c/2117114565/156",
+     "from": "FASHION COBRA",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
    "title_ru": "Бухта вдов",
    "title_orig": "Widow's Bay",
    "year": 2026,
@@ -5081,6 +5243,33 @@
    ]
   },
   {
+   "title_ru": "Демоны теневого царства",
+   "title_orig": "Daemons of the Shadow Realm",
+   "year": 2026,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: аниме от автора «Стального алхимика» и студии Bones"
+   ],
+   "sources": [
+    {
+     "src": "ig:8",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DYKgeBzsexV/",
+     "from": "@artgutkowski",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:47",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DPmBki8D8b3/",
+     "from": "@crunchyroll",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
    "title_ru": "Петушиный боец",
    "title_orig": "Rooster Fighter",
    "year": 2026,
@@ -5106,6 +5295,7 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
+    "2 сезон",
     "из видео"
    ],
    "sources": [
@@ -5114,6 +5304,13 @@
      "date": null,
      "url": "https://www.instagram.com/reel/DUP4aupiEjs/",
      "from": "@anixwor",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
      "via": "Instagram"
     },
     {
@@ -5139,13 +5336,30 @@
    "type": "Аниме",
    "confidence": "high",
    "kp_id": null,
-   "notes": [],
+   "notes": [
+    "из видео: самое ожидаемое фэнтези-аниме весны",
+    "из видео"
+   ],
    "sources": [
     {
      "src": "ig:12",
      "date": null,
      "url": "https://www.instagram.com/reel/DWxJ9xBjrIz/",
      "from": "@nishathenerd",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:15",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DWyO6OYCqn-/",
+     "from": "@moroekat",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:105",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DGSIAJ0tsaf/",
+     "from": "@hikaridomanime",
      "via": "Instagram"
     }
    ]
@@ -5444,6 +5658,34 @@
      "date": null,
      "url": "https://www.instagram.com/reel/DIszpbni5Mx/",
      "from": "@yanafelton",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Иллюзия рая",
+   "title_orig": "Heavenly Delusion",
+   "year": 2023,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: топ-3 непопулярных аниме",
+    "из карусели"
+   ],
+   "sources": [
+    {
+     "src": "ig:20",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DU_UqnOAEfP/",
+     "from": "@olesyapugster",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:45",
+     "date": null,
+     "url": "https://www.instagram.com/p/DO8xId-goKA/",
+     "from": "@melomankaz",
      "via": "Instagram"
     }
    ]
@@ -5787,7 +6029,8 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
-    "из карусели"
+    "из карусели",
+    "из видео: топ-10 аниме 2024"
    ],
    "sources": [
     {
@@ -5795,6 +6038,13 @@
      "date": null,
      "url": "https://www.instagram.com/p/DO8xId-goKA/",
      "from": "@melomankaz",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:117",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
+     "from": "@viktorgutman_",
      "via": "Instagram"
     }
    ]
@@ -5807,7 +6057,8 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
-    "из карусели"
+    "из карусели",
+    "из видео: топ-10 аниме 2024"
    ],
    "sources": [
     {
@@ -5815,6 +6066,13 @@
      "date": null,
      "url": "https://www.instagram.com/p/DO8xId-goKA/",
      "from": "@melomankaz",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:117",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
+     "from": "@viktorgutman_",
      "via": "Instagram"
     }
    ]
@@ -5827,7 +6085,8 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
-    "из карусели"
+    "из карусели",
+    "из видео: топ-10 аниме 2024"
    ],
    "sources": [
     {
@@ -5836,25 +6095,12 @@
      "url": "https://www.instagram.com/p/DO8xId-goKA/",
      "from": "@melomankaz",
      "via": "Instagram"
-    }
-   ]
-  },
-  {
-   "title_ru": "Иллюзия рая",
-   "title_orig": "Heavenly Delusion",
-   "year": 2023,
-   "type": "Аниме",
-   "confidence": "high",
-   "kp_id": null,
-   "notes": [
-    "из карусели"
-   ],
-   "sources": [
+    },
     {
-     "src": "ig:45",
+     "src": "ig:117",
      "date": null,
-     "url": "https://www.instagram.com/p/DO8xId-goKA/",
-     "from": "@melomankaz",
+     "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
+     "from": "@viktorgutman_",
      "via": "Instagram"
     }
    ]
@@ -6028,24 +6274,6 @@
    ]
   },
   {
-   "title_ru": "Демоны теневого царства",
-   "title_orig": "Daemons of the Shadow Realm",
-   "year": 2026,
-   "type": "Аниме",
-   "confidence": "high",
-   "kp_id": null,
-   "notes": [],
-   "sources": [
-    {
-     "src": "ig:47",
-     "date": null,
-     "url": "https://www.instagram.com/reel/DPmBki8D8b3/",
-     "from": "@crunchyroll",
-     "via": "Instagram"
-    }
-   ]
-  },
-  {
    "title_ru": "Очаровательная богиня еды",
    "title_orig": "Очаровательная богиня еды",
    "year": null,
@@ -6115,13 +6343,22 @@
    "type": "Аниме",
    "confidence": "high",
    "kp_id": null,
-   "notes": [],
+   "notes": [
+    "из видео"
+   ],
    "sources": [
     {
      "src": "ig:50",
      "date": null,
      "url": "https://www.instagram.com/reel/DOLiYoqEzKu/",
      "from": "@kira_yoshikagesss",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:74",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
+     "from": "@artgutkowski",
      "via": "Instagram"
     }
    ]
@@ -6149,6 +6386,13 @@
      "date": null,
      "url": "https://www.instagram.com/reel/DMoHsMBIXHB/",
      "from": "@top10anime_amvs",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:74",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
+     "from": "@artgutkowski",
      "via": "Instagram"
     }
    ]
@@ -6196,13 +6440,23 @@
    "type": "Аниме",
    "confidence": "high",
    "kp_id": null,
-   "notes": [],
+   "notes": [
+    "2 сезон",
+    "из видео"
+   ],
    "sources": [
     {
      "src": "ig:54",
      "date": null,
      "url": "https://www.instagram.com/reel/DNgJRrzRHAN/",
      "from": "@itsbarbiecole",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:74",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
+     "from": "@artgutkowski",
      "via": "Instagram"
     }
    ]
@@ -6445,13 +6699,22 @@
    "type": "Аниме",
    "confidence": "high",
    "kp_id": null,
-   "notes": [],
+   "notes": [
+    "из видео"
+   ],
    "sources": [
     {
      "src": "ig:69",
      "date": null,
      "url": "https://www.instagram.com/reel/DHQqib_v5m6/",
      "from": "@dailyjapansongs",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:116",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DEDHuMAv3Bg/",
+     "from": "@johnmarcoasks",
      "via": "Instagram"
     }
    ]
@@ -6555,6 +6818,115 @@
    ]
   },
   {
+   "title_ru": "Клинок, рассекающий демонов: Бесконечный замок",
+   "title_orig": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+   "year": 2025,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:74",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
+     "from": "@artgutkowski",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Дни Сакамото",
+   "title_orig": "Sakamoto Days",
+   "year": 2025,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:74",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
+     "from": "@artgutkowski",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:126",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DD_GK4YSaQ5/",
+     "from": "@bored.dazai",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Тёмный демон",
+   "title_orig": "Tougen Anki",
+   "year": 2025,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:74",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
+     "from": "@artgutkowski",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Необъятный океан",
+   "title_orig": "Grand Blue",
+   "year": 2018,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "2 сезон",
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:74",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
+     "from": "@artgutkowski",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Перевоплотился в седьмого принца, так что я буду совершенствовать свою магию, как захочу",
+   "title_orig": "I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability",
+   "year": 2024,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "2 сезон",
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:74",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
+     "from": "@artgutkowski",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
    "title_ru": "The Bucket and the List",
    "title_orig": "The Bucket and the List",
    "year": null,
@@ -6608,6 +6980,13 @@
      "date": null,
      "url": "https://www.instagram.com/reel/DLF7k0toWPV/",
      "from": "@kiranbnl_tt",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
      "via": "Instagram"
     },
     {
@@ -6795,6 +7174,26 @@
      "date": null,
      "url": "https://www.instagram.com/reel/DJHQb3BpWYT/",
      "from": "@mrsakuga",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Повседневная жизнь бессмертного короля",
+   "title_orig": "Xian Wang de Richang Shenghuo",
+   "year": 2020,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: Отрывок из аниме про парня с невероятной скрытой силой, который пытается сдержаться на испытании в магической академии."
+   ],
+   "sources": [
+    {
+     "src": "ig:88",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DI1Y74LKAlB/",
+     "from": "@animefilmvs",
      "via": "Instagram"
     }
    ]
@@ -7065,13 +7464,224 @@
    "type": "Аниме",
    "confidence": "high",
    "kp_id": null,
-   "notes": [],
+   "notes": [
+    "из видео"
+   ],
    "sources": [
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
+     "via": "Instagram"
+    },
     {
      "src": "ig:101",
      "date": null,
      "url": "https://www.instagram.com/reel/DH8ztzJxcfr/",
      "from": "@itsbarbiecole",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Однажды ведьма умрёт",
+   "title_orig": "Once Upon a Witch's Death",
+   "year": 2025,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Твоя форма",
+   "title_orig": "Your Forma",
+   "year": 2025,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Пожалуйста, наденьте их, Такаминэ-сан",
+   "title_orig": "Please Put Them On, Takamine-san",
+   "year": 2025,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Рок — скромность леди",
+   "title_orig": "Rock Is a Lady's Modesty",
+   "year": 2025,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Новая жизнь гениального целителя в тени",
+   "title_orig": "The Brilliant Healer's New Life in the Shadows",
+   "year": 2025,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Пока-пока, Земля",
+   "title_orig": "Bye Bye, Earth",
+   "year": 2024,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "2 сезон",
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Детектив за обеденным столом",
+   "title_orig": "The Dinner Table Detective",
+   "year": 2025,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Может ли существовать дружба между мужчиной и женщиной?",
+   "title_orig": "Can a Boy-Girl Friendship Survive?",
+   "year": 2025,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Пламенная бригада пожарных",
+   "title_orig": "Fire Force",
+   "year": 2019,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "3 сезон",
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:99",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
+     "from": "@taylor.anime.reviews",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Гаро: Печать пламени",
+   "title_orig": "Garo: The Animation",
+   "year": 2014,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: аниме MAPPA"
+   ],
+   "sources": [
+    {
+     "src": "ig:100",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DH7ie35t1d6/",
+     "from": "@jaeriddleanime",
      "via": "Instagram"
     }
    ]
@@ -7109,6 +7719,134 @@
      "date": null,
      "url": "https://www.instagram.com/reel/DHKXNUzN_iw/",
      "from": "@igndotcom",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Радуга: Семеро из шестой камеры второго блока",
+   "title_orig": "Rainbow",
+   "year": 2010,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: три редкие аниме-рекомендации"
+   ],
+   "sources": [
+    {
+     "src": "ig:104",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DG7eGi3NdpK/",
+     "from": "@skuffy_doo",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Один на вылет",
+   "title_orig": "One Outs",
+   "year": 2008,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: три редкие аниме-рекомендации"
+   ],
+   "sources": [
+    {
+     "src": "ig:104",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DG7eGi3NdpK/",
+     "from": "@skuffy_doo",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Клеймор",
+   "title_orig": "Claymore",
+   "year": 2007,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: три редкие аниме-рекомендации"
+   ],
+   "sources": [
+    {
+     "src": "ig:104",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DG7eGi3NdpK/",
+     "from": "@skuffy_doo",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Сага о Винланде",
+   "title_orig": "Vinland Saga",
+   "year": 2019,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: 10 из 10 аниме"
+   ],
+   "sources": [
+    {
+     "src": "ig:106",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DE4uFchCLYg/",
+     "from": "@sakyta_tt",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Для тебя, Бессмертный",
+   "title_orig": "To Your Eternity",
+   "year": 2021,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: 10 из 10 аниме"
+   ],
+   "sources": [
+    {
+     "src": "ig:106",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DE4uFchCLYg/",
+     "from": "@sakyta_tt",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Страна чудес смертников",
+   "title_orig": "Deadman Wonderland",
+   "year": 2011,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео",
+    "из карусели"
+   ],
+   "sources": [
+    {
+     "src": "ig:107",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DFCPCrOtykG/",
+     "from": "@anitime_more",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:111",
+     "date": null,
+     "url": "https://www.instagram.com/p/DESpFyEyMHK/",
+     "from": "@anifixtube",
      "via": "Instagram"
     }
    ]
@@ -7354,26 +8092,6 @@
    ]
   },
   {
-   "title_ru": "Страна чудес смертников",
-   "title_orig": "Deadman Wonderland",
-   "year": 2011,
-   "type": "Аниме",
-   "confidence": "high",
-   "kp_id": null,
-   "notes": [
-    "из карусели"
-   ],
-   "sources": [
-    {
-     "src": "ig:111",
-     "date": null,
-     "url": "https://www.instagram.com/p/DESpFyEyMHK/",
-     "from": "@anifixtube",
-     "via": "Instagram"
-    }
-   ]
-  },
-  {
    "title_ru": "Странствующая ведьма: Путешествие Элейны",
    "title_orig": "Wandering Witch: The Journey of Elaina",
    "year": 2020,
@@ -7429,6 +8147,26 @@
      "date": null,
      "url": "https://www.instagram.com/p/DESpFyEyMHK/",
      "from": "@anifixtube",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Плачущий призрак на пенсии",
+   "title_orig": "Let This Grieving Soul Retire",
+   "year": 2024,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "ig:112",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DAsH62hInRa/",
+     "from": "@animefilmvs",
      "via": "Instagram"
     }
    ]
@@ -7562,6 +8300,66 @@
      "date": null,
      "url": "https://www.instagram.com/p/DEngZCvzdsc/",
      "from": "Instagram: anime"
+    }
+   ]
+  },
+  {
+   "title_ru": "Слишком много проигравших героинь!",
+   "title_orig": "Makeine: Too Many Losing Heroines!",
+   "year": 2024,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: топ-10 аниме 2024"
+   ],
+   "sources": [
+    {
+     "src": "ig:117",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
+     "from": "@viktorgutman_",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Любовь с кончиков пальцев",
+   "title_orig": "A Sign of Affection",
+   "year": 2024,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: топ-10 аниме 2024"
+   ],
+   "sources": [
+    {
+     "src": "ig:117",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
+     "from": "@viktorgutman_",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Голубая шкатулка",
+   "title_orig": "Blue Box",
+   "year": 2024,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: топ-10 аниме 2024"
+   ],
+   "sources": [
+    {
+     "src": "ig:117",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
+     "from": "@viktorgutman_",
+     "via": "Instagram"
     }
    ]
   },
@@ -8258,26 +9056,6 @@
    ]
   },
   {
-   "title_ru": "Дни Сакамото",
-   "title_orig": "Sakamoto Days",
-   "year": 2025,
-   "type": "Аниме",
-   "confidence": "high",
-   "kp_id": null,
-   "notes": [
-    "из видео"
-   ],
-   "sources": [
-    {
-     "src": "ig:126",
-     "date": null,
-     "url": "https://www.instagram.com/reel/DD_GK4YSaQ5/",
-     "from": "@bored.dazai",
-     "via": "Instagram"
-    }
-   ]
-  },
-  {
    "title_ru": "Доктор Стоун: Научное будущее",
    "title_orig": "Dr. Stone: Science Future",
    "year": 2025,
@@ -8928,6 +9706,26 @@
    ]
   },
   {
+   "title_ru": "Книжный",
+   "title_orig": "Bookish",
+   "year": 2025,
+   "type": "Сериал",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: британский детектив Марка Гэтисса с вайбами Шерлока"
+   ],
+   "sources": [
+    {
+     "src": "ig:133",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DdzC_u_K0HQ/",
+     "from": "@h.navole",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
    "title_ru": "Бороуз",
    "title_orig": "The Boroughs",
    "year": null,
@@ -9347,7 +10145,8 @@
    "confidence": "high",
    "kp_id": null,
    "notes": [
-    "из карусели"
+    "из карусели",
+    "tmdb=movie/1465063"
    ],
    "sources": [
     {
@@ -9356,6 +10155,13 @@
      "url": "https://www.instagram.com/p/DXY2ozrDFTl/",
      "from": "@callmekhamza",
      "via": "Instagram"
+    },
+    {
+     "src": "tg:200",
+     "date": "2026-11-26",
+     "url": "https://t.me/c/2117114565/200",
+     "from": "Енотовая",
+     "via": "Telegram"
     }
    ]
   },
@@ -9546,6 +10352,32 @@
    ]
   },
   {
+   "title_ru": "Финикийская схема",
+   "title_orig": "The Phoenician Scheme",
+   "year": 2025,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: фильм Уэса Андерсона"
+   ],
+   "sources": [
+    {
+     "src": "ig:160",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DSSx5zxjN1f/",
+     "from": "@arsen__avanesov",
+     "via": "Instagram"
+    },
+    {
+     "src": "ig:165",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DVEUVVzCAGz/",
+     "from": "Instagram: movies"
+    }
+   ]
+  },
+  {
    "title_ru": "Красота",
    "title_orig": "The Beauty",
    "year": 2026,
@@ -9678,23 +10510,6 @@
      "url": "https://www.instagram.com/p/DVI8QQqiCO1/",
      "from": "@WEproject.media",
      "via": "Instagram"
-    }
-   ]
-  },
-  {
-   "title_ru": "Финикийская схема",
-   "title_orig": "The Phoenician Scheme",
-   "year": 2025,
-   "type": "Фильм",
-   "confidence": "high",
-   "kp_id": null,
-   "notes": [],
-   "sources": [
-    {
-     "src": "ig:165",
-     "date": null,
-     "url": "https://www.instagram.com/reel/DVEUVVzCAGz/",
-     "from": "Instagram: movies"
     }
    ]
   },
@@ -10857,6 +11672,26 @@
    ]
   },
   {
+   "title_ru": "Список жизни",
+   "title_orig": "The Life List",
+   "year": 2025,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: новый фильм Netflix"
+   ],
+   "sources": [
+    {
+     "src": "ig:209",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DIJSe42sgUk/",
+     "from": "@myann.de",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
    "title_ru": "Харлан Кобен. Невиновен",
    "title_orig": "El inocente",
    "year": 2021,
@@ -10872,6 +11707,26 @@
      "date": null,
      "url": "https://www.instagram.com/reel/DHI-nAdNHG2/",
      "from": "@kinop_es",
+     "via": "Instagram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Дожить до 100: Секреты голубых зон",
+   "title_orig": "Live to 100: Secrets of the Blue Zones",
+   "year": 2023,
+   "type": "Документальное",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: документальный мини-сериал Netflix"
+   ],
+   "sources": [
+    {
+     "src": "ig:212",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DFUrUQ0M-2Q/",
+     "from": "@id.kuralay",
      "via": "Instagram"
     }
    ]
@@ -11385,6 +12240,27 @@
    ]
   },
   {
+   "title_ru": "Джентльмены",
+   "title_orig": "The Gentlemen",
+   "year": 2024,
+   "type": "Сериал",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "2 сезон",
+    "tmdb=tv/236235"
+   ],
+   "sources": [
+    {
+     "src": "tg:183",
+     "date": "2026-10-25",
+     "url": "https://t.me/c/2117114565/183",
+     "from": "Midnite chronicles",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
    "title_ru": "NARNIA: THE MAGICIAN’S NEPHEW",
    "title_orig": "NARNIA: THE MAGICIAN’S NEPHEW",
    "year": null,
@@ -11571,10 +12447,10 @@
    ]
   },
   {
-   "title_ru": "Karōshi (2027)",
-   "title_orig": "Karōshi (2027)",
-   "year": null,
-   "type": "?",
+   "title_ru": "Karōshi",
+   "title_orig": "Karōshi",
+   "year": 2027,
+   "type": "Фильм",
    "confidence": "check",
    "kp_id": null,
    "notes": [],
@@ -11584,6 +12460,106 @@
      "date": "2026-11-11",
      "url": "https://t.me/c/2117114565/192",
      "from": "Midnite chronicles",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Крылья Оннеамис (Королевский десант)",
+   "title_orig": "Royal Space Force: The Wings of Honnêamise",
+   "year": 1987,
+   "type": "Аниме",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: Рекомендация классического научно-фантастического аниме 1987 года «Крылья Оннеамис»."
+   ],
+   "sources": [
+    {
+     "src": "tg:193",
+     "date": "2026-11-16",
+     "url": "https://t.me/c/2117114565/193",
+     "from": "@animelogy69",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Монстры-коммандос",
+   "title_orig": "Creature Commandos",
+   "year": 2024,
+   "type": "Мультфильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "tmdb=tv/219543"
+   ],
+   "sources": [
+    {
+     "src": "tg:194",
+     "date": "2026-11-16",
+     "url": "https://t.me/c/2117114565/194",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Хищные земли",
+   "title_orig": "Elevation",
+   "year": 2024,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: Обзор и рекомендация фантастического боевика «Хищные земли»."
+   ],
+   "sources": [
+    {
+     "src": "tg:195",
+     "date": "2026-11-18",
+     "url": "https://t.me/c/2117114565/195",
+     "from": "@ed.prokino",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Тетрис",
+   "title_orig": "Tetris",
+   "year": 2023,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: Обзор и рекомендация фантастического боевика «Хищные земли»."
+   ],
+   "sources": [
+    {
+     "src": "tg:195",
+     "date": "2026-11-18",
+     "url": "https://t.me/c/2117114565/195",
+     "from": "@ed.prokino",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Квест Вижена",
+   "title_orig": "VisionQuest",
+   "year": 2026,
+   "type": "Сериал",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "tmdb=tv/213375"
+   ],
+   "sources": [
+    {
+     "src": "tg:196",
+     "date": "2026-11-20",
+     "url": "https://t.me/c/2117114565/196",
+     "from": "ШишКИНО",
      "via": "Telegram"
     }
    ]
@@ -11602,6 +12578,146 @@
      "date": "2026-11-21",
      "url": "https://t.me/c/2117114565/197",
      "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Вечеринка",
+   "title_orig": "The Afterparty",
+   "year": 2022,
+   "type": "Сериал",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео: Рекомендация детективного комедийного сериала «Вечеринка», где каждая серия показывает одно расследование через призму разных жанров и взглядов подозр"
+   ],
+   "sources": [
+    {
+     "src": "tg:198",
+     "date": "2026-11-24",
+     "url": "https://t.me/c/2117114565/198",
+     "from": "@kino_no4ka",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Обитель зла",
+   "title_orig": "Resident Evil",
+   "year": 2026,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "tmdb=movie/1423191"
+   ],
+   "sources": [
+    {
+     "src": "tg:199",
+     "date": "2026-11-26",
+     "url": "https://t.me/c/2117114565/199",
+     "from": "Енотовая",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Прайм-тайм",
+   "title_orig": "Primetime",
+   "year": 2026,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "tmdb=movie/1375441"
+   ],
+   "sources": [
+    {
+     "src": "tg:199",
+     "date": "2026-11-26",
+     "url": "https://t.me/c/2117114565/199",
+     "from": "Енотовая",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Твоя мать, твоя мать, твоя мать",
+   "title_orig": "Your Mother Your Mother Your Mother",
+   "year": 2026,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "tmdb=movie/1437396"
+   ],
+   "sources": [
+    {
+     "src": "tg:199",
+     "date": "2026-11-26",
+     "url": "https://t.me/c/2117114565/199",
+     "from": "Енотовая",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "История бетона",
+   "title_orig": "The History of Concrete",
+   "year": 2026,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "tmdb=movie/1596296"
+   ],
+   "sources": [
+    {
+     "src": "tg:199",
+     "date": "2026-11-26",
+     "url": "https://t.me/c/2117114565/199",
+     "from": "Енотовая",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Тайный дневник Верити",
+   "title_orig": "Verity",
+   "year": 2026,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "tmdb=movie/1283515"
+   ],
+   "sources": [
+    {
+     "src": "tg:200",
+     "date": "2026-11-26",
+     "url": "https://t.me/c/2117114565/200",
+     "from": "Енотовая",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Разум и чувства",
+   "title_orig": "Sense and Sensibility",
+   "year": 2026,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "tmdb=movie/1503762"
+   ],
+   "sources": [
+    {
+     "src": "tg:200",
+     "date": "2026-11-26",
+     "url": "https://t.me/c/2117114565/200",
+     "from": "Енотовая",
      "via": "Telegram"
     }
    ]
@@ -11629,15 +12745,6 @@
  ],
  "unknown": [
   {
-   "src": "tg:156",
-   "date": "2026-04-18",
-   "url": "https://t.me/c/2117114565/156",
-   "from": "FASHION COBRA",
-   "via": "Telegram",
-   "note": "видео FASHION COBRA «Кино для свиданий: красивейшие фильмы, выпуск 10»",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
    "src": "tg:164",
    "date": "2026-05-10",
    "url": "https://t.me/c/2117114565/164",
@@ -11653,34 +12760,7 @@
    "from": "@manga.tetsu",
    "via": "Instagram",
    "note": "подборка аниме про вторжение пришельцев",
-   "reason": "Instagram не отдаёт это видео — открой и впиши название сам"
-  },
-  {
-   "src": "ig:8",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DYKgeBzsexV/",
-   "from": "@artgutkowski",
-   "via": "Instagram",
-   "note": "",
-   "reason": "Видео слишком большое для автоматического разбора — открой и впиши название сам"
-  },
-  {
-   "src": "ig:15",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DWyO6OYCqn-/",
-   "from": "@moroekat",
-   "via": "Instagram",
-   "note": "самое ожидаемое фэнтези-аниме весны",
-   "reason": "Видео слишком большое для автоматического разбора — открой и впиши название сам"
-  },
-  {
-   "src": "ig:20",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DU_UqnOAEfP/",
-   "from": "@olesyapugster",
-   "via": "Instagram",
-   "note": "топ-3 непопулярных аниме",
-   "reason": "Видео слишком большое для автоматического разбора — открой и впиши название сам"
+   "reason": "Ролик закрыт или удалён в Instagram — открой и впиши название сам"
   },
   {
    "src": "ig:66",
@@ -11689,133 +12769,7 @@
    "from": "@skuffy_doo",
    "via": "Instagram",
    "note": "блиц-рекомендации",
-   "reason": "Instagram не отдаёт это видео — открой и впиши название сам"
-  },
-  {
-   "src": "ig:74",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DLnb5PDM19j/",
-   "from": "@artgutkowski",
-   "via": "Instagram",
-   "note": "все новые аниме сезона",
-   "reason": "Видео слишком большое для автоматического разбора — открой и впиши название сам"
-  },
-  {
-   "src": "ig:88",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DI1Y74LKAlB/",
-   "from": "@animefilmvs",
-   "via": "Instagram",
-   "note": "код 93176",
-   "reason": "Видео слишком большое для автоматического разбора — открой и впиши название сам"
-  },
-  {
-   "src": "ig:99",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DHqMNhBR8M3/",
-   "from": "@taylor.anime.reviews",
-   "via": "Instagram",
-   "note": "",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "ig:100",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DH7ie35t1d6/",
-   "from": "@jaeriddleanime",
-   "via": "Instagram",
-   "note": "аниме MAPPA",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "ig:104",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DG7eGi3NdpK/",
-   "from": "@skuffy_doo",
-   "via": "Instagram",
-   "note": "три редкие аниме-рекомендации",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "ig:105",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DGSIAJ0tsaf/",
-   "from": "@hikaridomanime",
-   "via": "Instagram",
-   "note": "",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "ig:106",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DE4uFchCLYg/",
-   "from": "@sakyta_tt",
-   "via": "Instagram",
-   "note": "10 из 10 аниме",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "ig:107",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DFCPCrOtykG/",
-   "from": "@anitime_more",
-   "via": "Instagram",
-   "note": "",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "ig:112",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DAsH62hInRa/",
-   "from": "@animefilmvs",
-   "via": "Instagram",
-   "note": "код 260",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "ig:113",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DDeMj-3oDt9/",
-   "from": "@rula1337",
-   "via": "Instagram",
-   "note": "",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "ig:116",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DEDHuMAv3Bg/",
-   "from": "@johnmarcoasks",
-   "via": "Instagram",
-   "note": "",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "ig:117",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DEM_o04IrfY/",
-   "from": "@viktorgutman_",
-   "via": "Instagram",
-   "note": "топ-10 новых аниме 2024",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "ig:133",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DdzC_u_K0HQ/",
-   "from": "@h.navole",
-   "via": "Instagram",
-   "note": "сериал «с вайбами Шерлока»: Лондон прошлого века, книжный магазин",
-   "reason": "Видео слишком большое для автоматического разбора — открой и впиши название сам"
-  },
-  {
-   "src": "ig:160",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DSSx5zxjN1f/",
-   "from": "@arsen__avanesov",
-   "via": "Instagram",
-   "note": "видео про Уэса Андерсона",
-   "reason": "Видео слишком большое для автоматического разбора — открой и впиши название сам"
+   "reason": "Ролик закрыт или удалён в Instagram — открой и впиши название сам"
   },
   {
    "src": "ig:183",
@@ -11824,7 +12778,7 @@
    "from": "@kino_chet",
    "via": "Instagram",
    "note": "",
-   "reason": "Instagram не отдаёт это видео — открой и впиши название сам"
+   "reason": "Ролик закрыт или удалён в Instagram — открой и впиши название сам"
   },
   {
    "src": "ig:189",
@@ -11832,7 +12786,7 @@
    "url": "https://www.instagram.com/reel/DPAFPemjDuj/",
    "from": "Instagram: movies",
    "note": "постапокалипсис + политический триллер",
-   "reason": "Instagram не отдаёт это видео — открой и впиши название сам"
+   "reason": "Ролик закрыт или удалён в Instagram — открой и впиши название сам"
   },
   {
    "src": "ig:201",
@@ -11841,7 +12795,7 @@
    "from": "@kinovpn",
    "via": "Instagram",
    "note": "",
-   "reason": "Instagram не отдаёт это видео — открой и впиши название сам"
+   "reason": "Ролик закрыт или удалён в Instagram — открой и впиши название сам"
   },
   {
    "src": "ig:203",
@@ -11850,34 +12804,7 @@
    "from": "@kinovpn",
    "via": "Instagram",
    "note": "мультфильм",
-   "reason": "Instagram не отдаёт это видео — открой и впиши название сам"
-  },
-  {
-   "src": "ig:209",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DIJSe42sgUk/",
-   "from": "@myann.de",
-   "via": "Instagram",
-   "note": "новый фильм Netflix",
-   "reason": "Видео слишком большое для автоматического разбора — открой и впиши название сам"
-  },
-  {
-   "src": "ig:212",
-   "date": null,
-   "url": "https://www.instagram.com/reel/DFUrUQ0M-2Q/",
-   "from": "@id.kuralay",
-   "via": "Instagram",
-   "note": "",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "tg:183",
-   "date": "2026-10-25",
-   "url": "https://t.me/c/2117114565/183",
-   "from": "Midnite chronicles",
-   "via": "Telegram",
-   "note": "Ух ептыть, второй сезон хорош. Хороший привет THE GODFATHER: PART II. #охренител",
-   "reason": "Видео недоступно — открой и впиши название сам"
+   "reason": "Ролик закрыт или удалён в Instagram — открой и впиши название сам"
   },
   {
    "src": "tg:186",
@@ -11886,7 +12813,7 @@
    "from": "@kinopapahd",
    "via": "Telegram",
    "note": "https://www.instagram.com/reel/DfCxKjcCAd9/?srtk=MXJ6ZTNiNmIyb2xpdQ==",
-   "reason": "Видео недоступно — открой и впиши название сам"
+   "reason": "Ролик закрыт или удалён в Instagram — открой и впиши название сам"
   },
   {
    "src": "tg:187",
@@ -11895,70 +12822,7 @@
    "from": "@tut_cinema",
    "via": "Telegram",
    "note": "https://www.instagram.com/reel/DdaxhGsthT4/?exln=MXNnbTdxcmV6N3I1OA==",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "tg:193",
-   "date": "2026-11-16",
-   "url": "https://t.me/c/2117114565/193",
-   "from": "@animelogy69",
-   "via": "Telegram",
-   "note": "https://www.instagram.com/reel/Dfr8Muaogyi/",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "tg:194",
-   "date": "2026-11-16",
-   "url": "https://t.me/c/2117114565/194",
-   "from": "Свои посты",
-   "via": "Telegram",
-   "note": "пост без текста",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "tg:195",
-   "date": "2026-11-18",
-   "url": "https://t.me/c/2117114565/195",
-   "from": "@ed.prokino",
-   "via": "Telegram",
-   "note": "https://www.instagram.com/reel/DcgWYklKH93/?jplx=MXE5eTNyZjQxZmV4aQ==",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "tg:196",
-   "date": "2026-11-20",
-   "url": "https://t.me/c/2117114565/196",
-   "from": "ШишКИНО",
-   "via": "Telegram",
-   "note": "Кажется, впервые за десять лет вижу постер к проекту Марвел, который действитель",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "tg:198",
-   "date": "2026-11-24",
-   "url": "https://t.me/c/2117114565/198",
-   "from": "@kino_no4ka",
-   "via": "Telegram",
-   "note": "https://www.instagram.com/reel/Df-CRHnhexu/?bqrl=MTJkYXM1Y3gwcXY1Yw==",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "tg:199",
-   "date": "2026-11-26",
-   "url": "https://t.me/c/2117114565/199",
-   "from": "Енотовая",
-   "via": "Telegram",
-   "note": "🔥 Цифровые #релизы даже не недели, а дня: 🔘\"Обитель зла\" - 3 ноября. 🔘\"Праймтайм",
-   "reason": "Видео недоступно — открой и впиши название сам"
-  },
-  {
-   "src": "tg:200",
-   "date": "2026-11-26",
-   "url": "https://t.me/c/2117114565/200",
-   "from": "Енотовая",
-   "via": "Telegram",
-   "note": "🔥Цифровые релизы сегодняшнего дня: Мультфильм \"Остров забвения\" и фильмы \"Тайный",
-   "reason": "Видео недоступно — открой и впиши название сам"
+   "reason": "Ролик закрыт или удалён в Instagram — открой и впиши название сам"
   }
  ],
  "skipped": [

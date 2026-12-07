@@ -1,10 +1,10 @@
-# Daily: read new channel posts, add titles typed on the site, rebuild the catalog, publish.
+# Every 4 hours: read new channel posts, add titles typed on the site, rebuild the catalog, publish.
 # Also runs from the "Обновить" button on the site (workflow_dispatch).
 name: Обновление каталога
 
 on:
   schedule:
-    - cron: "0 8 * * *"   # каждый день в 11:00 по Минску — после сброса дневной квоты Gemini
+    - cron: "17 */4 * * *"   # каждые 4 часа (в :17 минуты — без пиковой очереди GitHub)
   workflow_dispatch:
 
 permissions:
@@ -19,8 +19,8 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
 
@@ -28,7 +28,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install telethon certifi yt-dlp
+      - run: pip install telethon certifi yt-dlp imageio-ffmpeg
 
       - name: Кэш ответов TMDB, OMDb и других сервисов
         uses: actions/cache@v4
@@ -51,21 +51,42 @@ jobs:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
 
       - name: Сохранить изменения
+        id: commit
         run: |
           git config user.name "catalog-bot"
           git config user.email "catalog-bot@users.noreply.github.com"
           git add data/manual_titles.txt data/sources.json data/draft.json data/draft.md site/data/catalog.json
-          git diff --cached --quiet || git commit -m "Обновление каталога $(date -u +%F)"
-          # если за время обновления в репозиторий что-то отправили — подтягиваем и пробуем снова
-          for i in 1 2 3; do
-            git pull --rebase -X theirs && git push && break
-            sleep 5
-          done
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Обновление каталога $(date -u +%F)"
+            # если за время обновления в репозиторий что-то отправили — подтягиваем и пробуем снова
+            for i in 1 2 3; do
+              git pull --rebase -X theirs && git push && break
+              sleep 5
+            done
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Метка версии против старого кэша
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
         run: sed -i "s/?v=dev/?v=${{ github.run_number }}/g" site/index.html
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+
+      - name: Собрать артефакт сайта
+        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
-      - uses: actions/deploy-pages@v4
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Опубликовать сайт
+        id: deployment
+        uses: actions/deploy-pages@v4
