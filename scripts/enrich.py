@@ -75,9 +75,12 @@ def compact(s):
     return norm(s).replace(" ", "")
 
 def clean_query(s):
-    """Strip '(2027)' or trailing season markers for broader TMDB lookup."""
+    """Strip '(2027)' or trailing season/OVA markers for broader TMDB lookup."""
     s = re.sub(r"\s*\((?:19|20)\d{2}\)\s*", " ", s or "").strip()
-    s = re.sub(r"\s*(?:\d+(?:st|nd|rd|th)?\s+season|season\s+\d+|part\s+\d+|сезон\s+\d+|\d+\s*сезон)\s*$", "", s, flags=re.I).strip(" :-–—")
+    s = re.sub(
+        r"\s*(?:\d+(?:st|nd|rd|th)?\s+season|season\s+\d+|part\s+\d+|act\.?\s*\d+|сезон\s+\d+|\d+\s*сезон|(?:\d+\s+)?(?:ova|oad|ona|special)s?)\s*$",
+        "", s, flags=re.I,
+    ).strip(" :-–—")
     return s
 
 def is_latin(s):
@@ -85,7 +88,13 @@ def is_latin(s):
 
 def year_ok(result, item):
     date = result.get("release_date") or result.get("first_air_date") or ""
-    return not item["year"] or not date[:4].isdigit() or abs(int(date[:4]) - item["year"]) <= 1
+    if not item["year"] or not date[:4].isdigit():
+        return True
+    ry = int(date[:4])
+    if abs(ry - item["year"]) <= 1:
+        return True
+    # Multi-season TV/anime: TMDB keeps season 1's premiere year
+    return result.get("media_type") == "tv" and item["type"] in ("Аниме", "Сериал", "Мультфильм") and ry < item["year"]
 
 
 def score(result, item, extra_names=()):
@@ -95,9 +104,13 @@ def score(result, item, extra_names=()):
     raw_want = [item["title_orig"], item["title_ru"], clean_query(item["title_orig"]), clean_query(item["title_ru"]), *extra_names]
     want = {norm(x) for x in raw_want if x} - {""}
     want_c = {compact(x) for x in raw_want if x and len(compact(x)) >= 5}
+    base_prefixes = {norm(x.split(":", 1)[0]) for x in (clean_query(item["title_orig"]), clean_query(item["title_ru"])) if ":" in x}
+    base_prefixes = {p for p in base_prefixes if len(p) >= 4}
     s = 0.0
     if (names & want) or (names_c & want_c):
         s += 10
+    elif result.get("media_type") == "tv" and (names & base_prefixes) and year_ok(result, item):
+        s += 7  # sequel subtitle in post ("Bleach: Sennen Kessen-hen") vs main series ("Bleach") on TMDB
     elif any(len(w) >= 8 and w in n for w in want for n in names if n) and year_ok(result, item):
         s += 6  # the post gives a short form of the full title: "The Rings of Power" in "The Lord of the Rings: The Rings of Power"
     elif any(w and (w in n or n in w) for w in want for n in names if n):
@@ -118,11 +131,23 @@ def score(result, item, extra_names=()):
             break
     date = result.get("release_date") or result.get("first_air_date") or ""
     if item["year"] and date[:4].isdigit():
-        diff = abs(int(date[:4]) - item["year"])
-        s += 6 if diff == 0 else 3 if diff == 1 else -3 if diff > 3 else 0
+        ry = int(date[:4])
+        diff = abs(ry - item["year"])
+        is_ongoing_tv = result.get("media_type") == "tv" and item["type"] in ("Аниме", "Сериал", "Мультфильм") and ry < item["year"]
+        if diff == 0:
+            s += 6
+        elif diff == 1:
+            s += 3
+        elif diff > 3 and not is_ongoing_tv:
+            s -= 6 if (result.get("media_type") == "movie" and diff > 5) else 3
     want_media = {"Фильм": "movie", "Сериал": "tv"}.get(item["type"])
     if want_media and result.get("media_type") == want_media:
         s += 3
+    gids = set(result.get("genre_ids") or [])
+    if item["type"] in ("Аниме", "Мультфильм"):
+        s += 2 if 16 in gids else -8
+    elif item["type"] == "Документальное" and gids and 99 not in gids:
+        s -= 5
     s += min(result.get("popularity", 0), 100) / 50
     return s
 
@@ -137,13 +162,15 @@ def shikimori_aliases(item):
             continue
         if not res:
             return []
-        best = None
-        for r in res:
-            y = (r.get("aired_on") or "")[:4]
-            if item["year"] and y.isdigit() and abs(int(y) - item["year"]) > 2:
-                continue
-            best = r
-            break
+        q_norm = norm(q_raw)
+        best = next((r for r in res if norm(r.get("name")) == q_norm or norm(r.get("russian")) == q_norm), None)
+        if not best:
+            for r in res:
+                y = (r.get("aired_on") or "")[:4]
+                if item["year"] and y.isdigit() and abs(int(y) - item["year"]) > 2:
+                    continue
+                best = r
+                break
         best = best or res[0]
         det = fetch(f"{host}/api/animes/{best['id']}") or {}
         aliases = []
@@ -183,14 +210,28 @@ def find_tmdb(item):
                 continue
             seen_q.add((query, lang))
             res = tmdb("/search/multi", query=query, language=lang, include_adult="false") or {}
-            for r in res.get("results", [])[:8]:
-                if r.get("media_type") not in ("movie", "tv"):
-                    continue
+            candidates = [r for r in res.get("results", []) if r.get("media_type") in ("movie", "tv")][:12]
+            for r in candidates:
                 s = score(r, item, extra_names)
                 if s > best_score:
                     best, best_score = r, s
             if best_score >= 14:
                 break
+        # Year-scoped fallback for common titles where /search/multi top page is flooded with people or newer remakes
+        want_media = {"Фильм": "movie", "Сериал": "tv"}.get(item["type"])
+        if best_score < 14 and item["year"] and want_media:
+            year_param = {"year": item["year"]} if want_media == "movie" else {"first_air_date_year": item["year"]}
+            for query, lang in q_list[:2]:
+                if not query:
+                    continue
+                res = tmdb(f"/search/{want_media}", query=query, language=lang, include_adult="false", **year_param) or {}
+                for r in res.get("results", [])[:8]:
+                    r_typed = {**r, "media_type": want_media}
+                    s = score(r_typed, item, extra_names)
+                    if s > best_score:
+                        best, best_score = r_typed, s
+                if best_score >= 14:
+                    break
         return best, best_score
 
     best, best_score = search_pass(queries)

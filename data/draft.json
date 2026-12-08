@@ -4575,7 +4575,9 @@
    "type": "Сериал",
    "confidence": "high",
    "kp_id": null,
-   "notes": [],
+   "notes": [
+    "из видео"
+   ],
    "sources": [
     {
      "src": "tg:157",
@@ -4604,6 +4606,13 @@
      "url": "https://t.me/c/2117114565/181",
      "from": "Свои посты",
      "via": "Telegram"
+    },
+    {
+     "src": "ig:134",
+     "date": null,
+     "url": "https://www.instagram.com/reel/DdbSs-1Mf8T/",
+     "from": "@xim.media",
+     "via": "Instagram"
     }
    ]
   },
@@ -9317,12 +9326,13 @@
   },
   {
    "title_ru": "Этот замечательный мир!",
-   "title_orig": "Kono Subarashii Sekai ni Shukufuku wo! 3 OVA",
-   "year": 2025,
+   "title_orig": "KonoSuba: God's Blessing on This Wonderful World!",
+   "year": 2016,
    "type": "Аниме",
    "confidence": "high",
    "kp_id": null,
    "notes": [
+    "3 сезон OVA",
     "из видео"
    ],
    "sources": [
@@ -9451,8 +9461,7 @@
    "kp_id": null,
    "notes": [
     "пока только тизер",
-    "tmdb=none",
-    "из видео"
+    "tmdb=none"
    ],
    "sources": [
     {
@@ -9461,13 +9470,6 @@
      "url": "https://www.instagram.com/reel/DCSvBwsRCtg/",
      "from": "@animenewsguy",
      "via": "Instagram"
-    },
-    {
-     "src": "tg:191",
-     "date": "2026-11-06",
-     "url": "https://t.me/c/2117114565/191",
-     "from": "@olacarew",
-     "via": "Telegram"
     }
    ]
   },
@@ -9728,7 +9730,7 @@
   {
    "title_ru": "Бороуз",
    "title_orig": "The Boroughs",
-   "year": null,
+   "year": 2026,
    "type": "Сериал",
    "confidence": "high",
    "kp_id": null,
@@ -9748,26 +9750,6 @@
      "date": null,
      "url": "https://www.instagram.com/reel/DXRioKeD5zN/",
      "from": "@feedonfilms",
-     "via": "Instagram"
-    }
-   ]
-  },
-  {
-   "title_ru": "Бухта вдов",
-   "title_orig": "",
-   "year": null,
-   "type": "Сериал",
-   "confidence": "check",
-   "kp_id": null,
-   "notes": [
-    "из видео"
-   ],
-   "sources": [
-    {
-     "src": "ig:134",
-     "date": null,
-     "url": "https://www.instagram.com/reel/DdbSs-1Mf8T/",
-     "from": "@xim.media",
      "via": "Instagram"
     }
    ]
@@ -12360,7 +12342,7 @@
   {
    "title_ru": "Ночь дурака",
    "title_orig": "Fool Night",
-   "year": null,
+   "year": 2026,
    "type": "Аниме",
    "confidence": "high",
    "kp_id": null,
@@ -12443,6 +12425,26 @@
      "date": "2026-11-05",
      "url": "https://www.themoviedb.org/tv/118956",
      "from": "Добавлено на сайте"
+    }
+   ]
+  },
+  {
+   "title_ru": "Инстинкт",
+   "title_orig": "Instinct",
+   "year": 2018,
+   "type": "Сериал",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "из видео"
+   ],
+   "sources": [
+    {
+     "src": "tg:191",
+     "date": "2026-11-06",
+     "url": "https://t.me/c/2117114565/191",
+     "from": "@olacarew",
+     "via": "Telegram"
     }
    ]
   },

@@ -554,7 +554,7 @@ ig:126|Фармагия|Farmagia|2025|A|+|из видео
 ig:126|Медово-лимонная содовая|Honey Lemon Soda|2025|A|+|из видео
 ig:126|Туалетный мальчик Ханако|Jibaku Shounen Hanako-kun 2|2025|A|+|из видео
 ig:126|Жизнь в другом мире с покупками через интернет для мужчины за сорок|Around 40 Otoko no Isekai Tsuuhan Seikatsu|2025|A|+|из видео
-ig:126|Этот замечательный мир!|Kono Subarashii Sekai ni Shukufuku wo! 3 OVA|2025|A|+|из видео
+ig:126|Этот замечательный мир!|KonoSuba: God's Blessing on This Wonderful World!|2016|A|+|3 сезон OVA; из видео
 ig:126|Роза Версаля|Versailles no Bara|2025|A|+|из видео
 ig:126|Красный рейнджер становится авантюристом в другом мире|Sentai Red Isekai de Boukensha ni Naru|2025|A|+|из видео
 ig:126|Юбель Блатт|Übel Blatt|2025|A|+|из видео
@@ -582,7 +582,7 @@ ig:132|Душа|Soul|2020|C|+|
 ig:132|То, что внутри|What's Inside|2024|F|+|
 ig:133|Книжный|Bookish|2025|S|+|из видео: британский детектив Марка Гэтисса с вайбами Шерлока
 ig:134|Бороуз|The Boroughs||S|+|из видео
-ig:134|Бухта вдов|||S|?|из видео
+ig:134|Бухта вдов|Widow's Bay|2026|S|+|из видео
 ig:135|Последний единорог|The Last Unicorn|1982|C|+|
 ig:136|Сахар|That Sugar Film|2014|D|+|
 ig:136|Сладкая лихорадка|Fed Up|2014|D|?|

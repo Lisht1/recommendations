@@ -633,14 +633,13 @@ def main():
                     p["from"] = "@" + author
             sources["telegram"][str(p["id"])] = {"date": p["date"], "from": p["from"]}
             # If the post is just a link to an IG reel / YouTube video, try downloading it right away
-            if env.get("GEMINI_KEY") and not p.get("video") and not p.get("images"):
-                link = next((l for l in p["links"] if re.search(r"instagram\.com/(reel|p)/|youtu", l)), None)
-                if link:
-                    vid, _ = download_video(link)
-                    if vid:
-                        p["video"] = vid
-                    elif "instagram.com/p/" in link:
-                        p["images"] = download_carousel(link)
+            ext_link = next((l for l in p["links"] if re.search(r"instagram\.com/(reel|p)/|youtu", l)), None)
+            if env.get("GEMINI_KEY") and not p.get("video") and not p.get("images") and ext_link:
+                vid, _ = download_video(ext_link)
+                if vid:
+                    p["video"] = vid
+                elif "instagram.com/p/" in ext_link:
+                    p["images"] = download_carousel(ext_link)
             ai_ok = True
             try:
                 if env.get("GEMINI_KEY") and p is not posts[0]:
@@ -655,12 +654,18 @@ def main():
                 new_lines += [to_line(src, t) for t in titles]
                 print(f"  {src}: " + ", ".join(t.get("title_ru") or t.get("title_orig") or "?" for t in titles))
             else:
+                # Avoid re-running Gemini 4h later if AI already saw the full post (no missing video)
+                fully_seen = ai_ok and bool(env.get("GEMINI_KEY")) and not p.get("video_too_big") and (
+                    not ext_link or bool(p.get("video")) or len(p.get("images") or []) > 1
+                )
+                if fully_seen:
+                    sources.setdefault("video_tried", {})[src] = datetime.date.today().isoformat()
                 snippet = re.sub(r"\s+", " ", p["text"] or "")[:80] or "пост без текста"
                 hints = candidates(p)
                 if hints:
                     snippet += " — возможно: " + ", ".join(f"«{h}»" for h in hints)
                 new_lines.append(f"{src}|!unknown|||||{snippet.replace('|', '/')}")
-                print(f"  {src}: не распознан" + (" (повторим на следующем запуске)" if not ai_ok else ""))
+                print(f"  {src}: не распознан" + (" (повторим на следующем запуске)" if not fully_seen else ""))
         if posts:
             sources["last_tg_id"] = max(max(p.get("all_ids", [p["id"]])) for p in posts)
     else:

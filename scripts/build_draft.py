@@ -27,6 +27,20 @@ def source_info(src):
         return {"src": src, "date": None, "url": item["url"], "from": "@" + item["author"], "via": "Instagram"}
     return {"src": src, "date": None, "url": item["url"], "from": "Instagram: " + item["collection"]}
 
+def tmdb_override(note):
+    for part in (x.strip() for x in note.split(";")):
+        if part.startswith("tmdb="):
+            return part.split("=", 1)[1]
+    return None
+
+def types_conflict(t1, t2):
+    if "?" in (t1, t2) or "" in (t1, t2) or t1 == t2:
+        return False
+    # Animation categories ("A"/"C") can occasionally overlap in manual tags, others are distinct works
+    if {t1, t2} == {"A", "C"}:
+        return False
+    return True
+
 titles, unknown, skipped = {}, [], []
 for line in (data / "manual_titles.txt").read_text(encoding="utf-8").splitlines():
     if not line.strip() or line.startswith("#"):
@@ -37,14 +51,34 @@ for line in (data / "manual_titles.txt").read_text(encoding="utf-8").splitlines(
         skipped.append({**info, "note": note}); continue
     if ru == "!unknown":
         unknown.append({**info, "note": note}); continue
-    key = orig.lower().strip() or ru.lower().strip()
-    key = re.sub(r"[^\w:]+", " ", key).strip()
+    base_key = orig.lower().strip() or ru.lower().strip()
+    base_key = re.sub(r"[^\w:]+", " ", base_key).strip()
+    yr = int(year) if year.isdigit() else None
+    ov = tmdb_override(note)
+    key = base_key
+    idx = 1
+    while key in titles:
+        ex = titles[key]
+        ex_ov = tmdb_override("; ".join(ex["notes"]))
+        ov_conflict = (ov == "none") != (ex_ov == "none") or (ov and ex_ov and ov != ex_ov)
+        film_year_conflict = (typ == "F" and ex["_raw_type"] == "F" and yr and ex["year"] and abs(yr - ex["year"]) > 2)
+        if ov_conflict or types_conflict(typ, ex["_raw_type"]) or film_year_conflict:
+            idx += 1
+            key = f"{base_key}#{idx}"
+        else:
+            break
     if key not in titles:
-        titles[key] = {"title_ru": ru, "title_orig": orig, "year": int(year) if year.isdigit() else None,
-                       "type": TYPES.get(typ, typ), "confidence": "high" if conf == "+" else "check",
+        titles[key] = {"title_ru": ru, "title_orig": orig, "year": yr,
+                       "type": TYPES.get(typ, typ), "_raw_type": typ,
+                       "confidence": "high" if conf == "+" else "check",
                        "kp_id": orig[3:] if orig.startswith("kp:") else None,
                        "notes": [], "sources": []}
     t = titles[key]
+    if not t["year"] and yr:
+        t["year"] = yr
+    if t["type"] == "?" and typ != "?":
+        t["type"] = TYPES.get(typ, typ)
+        t["_raw_type"] = typ
     for n in filter(None, (x.strip() for x in note.split(";"))):
         if n not in t["notes"]:
             t["notes"].append(n)
@@ -54,6 +88,8 @@ for line in (data / "manual_titles.txt").read_text(encoding="utf-8").splitlines(
         t["sources"].append(info)
 
 items = list(titles.values())
+for t in items:
+    t.pop("_raw_type", None)
 # a post that later got a title (typed on the site) is no longer "unknown"
 known = {s["src"] for t in items for s in t["sources"]} | {s["src"] for s in skipped}
 REASONS = {"недоступно": "Ролик закрыт или удалён в Instagram — открой и впиши название сам",

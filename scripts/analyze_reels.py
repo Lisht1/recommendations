@@ -247,12 +247,23 @@ def analyse(src, url, caption, author):
     return send_video_file(path, name, caption, author)
 
 
+def strip_year_suffix(name):
+    s = str(name or "").replace("|", "/").replace("\n", " ").strip()
+    m = re.search(r"\s*\(((?:19|20)\d{2})\)\s*$", s)
+    if m:
+        return s[:m.start()].strip(), int(m.group(1))
+    return s, None
+
+
 def to_line(src, t, note):
-    clean = lambda s: str(s or "").replace("|", "/").replace("\n", " ").strip()
-    year = t.get("year") if isinstance(t.get("year"), int) else ""
+    ru, y1 = strip_year_suffix(t.get("title_ru"))
+    orig, y2 = strip_year_suffix(t.get("title_orig"))
+    year = t.get("year") if isinstance(t.get("year"), int) else (y1 or y2 or "")
     typ = t.get("type") if t.get("type") in ("F", "S", "A", "C", "D") else "?"
     conf = "+" if t.get("confidence") == "+" else "?"
-    return f"{src}|{clean(t.get('title_ru'))}|{clean(t.get('title_orig'))}|{year}|{typ}|{conf}|{clean(note)}"
+    extra = str(t.get("note") or "").replace("|", "/").replace("\n", " ").strip()
+    full_note = "; ".join(filter(None, [extra, str(note or "").replace("|", "/").replace("\n", " ").strip()]))
+    return f"{src}|{ru}|{orig}|{year}|{typ}|{conf}|{full_note}"
 
 
 def main():
