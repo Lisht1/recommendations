@@ -794,3 +794,14 @@ tg:200|Разум и чувства|Sense and Sensibility|2026|F|+|tmdb=movie/15
 # автообновление 2026-12-04
 tg:201|Ночь дурака|Fool Night|2026|A|+|из видео
 tg:202|В движении|Moving|2023|S|?|из видео
+
+# автообновление 2026-12-13
+tg:203|Человек-паук: За пределами вселенных|Spider-Man: Beyond the Spider-Verse||C|+|
+tg:203|Секретный уровень|Secret Level||C|+|2 сезон
+tg:203|Обитель зла: Фрагменты|Resident Evil Fragments||A|?|
+tg:203|Киберпанк: Истории Найт-Сити|Cyberpunk: Night City Stories||A|?|
+tg:203|Операция Найтфолл|Operation Nightfall||C|?|
+tg:203|Лона|Lona||A|?|
+tg:203|Секиро: Без поражений|Sekiro: No Defeat||A|?|
+tg:203|Призрак Цусимы|Ghost of Tsushima||A|?|
+tg:203|Кагурабати|Kagurabachi||A|?|

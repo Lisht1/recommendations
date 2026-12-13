@@ -12743,6 +12743,170 @@
      "via": "Telegram"
     }
    ]
+  },
+  {
+   "title_ru": "Человек-паук: За пределами вселенных",
+   "title_orig": "Spider-Man: Beyond the Spider-Verse",
+   "year": null,
+   "type": "Мультфильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:203",
+     "date": "2026-12-13",
+     "url": "https://t.me/c/2117114565/203",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Секретный уровень",
+   "title_orig": "Secret Level",
+   "year": null,
+   "type": "Мультфильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [
+    "2 сезон"
+   ],
+   "sources": [
+    {
+     "src": "tg:203",
+     "date": "2026-12-13",
+     "url": "https://t.me/c/2117114565/203",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Обитель зла: Фрагменты",
+   "title_orig": "Resident Evil Fragments",
+   "year": null,
+   "type": "Аниме",
+   "confidence": "check",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:203",
+     "date": "2026-12-13",
+     "url": "https://t.me/c/2117114565/203",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Киберпанк: Истории Найт-Сити",
+   "title_orig": "Cyberpunk: Night City Stories",
+   "year": null,
+   "type": "Аниме",
+   "confidence": "check",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:203",
+     "date": "2026-12-13",
+     "url": "https://t.me/c/2117114565/203",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Операция Найтфолл",
+   "title_orig": "Operation Nightfall",
+   "year": null,
+   "type": "Мультфильм",
+   "confidence": "check",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:203",
+     "date": "2026-12-13",
+     "url": "https://t.me/c/2117114565/203",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Лона",
+   "title_orig": "Lona",
+   "year": null,
+   "type": "Аниме",
+   "confidence": "check",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:203",
+     "date": "2026-12-13",
+     "url": "https://t.me/c/2117114565/203",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Секиро: Без поражений",
+   "title_orig": "Sekiro: No Defeat",
+   "year": null,
+   "type": "Аниме",
+   "confidence": "check",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:203",
+     "date": "2026-12-13",
+     "url": "https://t.me/c/2117114565/203",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Призрак Цусимы",
+   "title_orig": "Ghost of Tsushima",
+   "year": null,
+   "type": "Аниме",
+   "confidence": "check",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:203",
+     "date": "2026-12-13",
+     "url": "https://t.me/c/2117114565/203",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Кагурабати",
+   "title_orig": "Kagurabachi",
+   "year": null,
+   "type": "Аниме",
+   "confidence": "check",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:203",
+     "date": "2026-12-13",
+     "url": "https://t.me/c/2117114565/203",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
   }
  ],
  "unknown": [
