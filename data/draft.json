@@ -12060,6 +12060,13 @@
      "url": "https://www.instagram.com/reel/C94vt95xhQl/",
      "from": "@kinop_es",
      "via": "Instagram"
+    },
+    {
+     "src": "tg:204",
+     "date": "2026-12-17",
+     "url": "https://t.me/c/2117114565/204",
+     "from": "VISIONROOM",
+     "via": "Telegram"
     }
    ]
   },
@@ -12904,6 +12911,132 @@
      "date": "2026-12-13",
      "url": "https://t.me/c/2117114565/203",
      "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Любовное настроение",
+   "title_orig": "In the Mood for Love",
+   "year": 2000,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:204",
+     "date": "2026-12-17",
+     "url": "https://t.me/c/2117114565/204",
+     "from": "VISIONROOM",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Конформист",
+   "title_orig": "Il conformista",
+   "year": 1970,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:204",
+     "date": "2026-12-17",
+     "url": "https://t.me/c/2117114565/204",
+     "from": "VISIONROOM",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Ида",
+   "title_orig": "Ida",
+   "year": 2013,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:204",
+     "date": "2026-12-17",
+     "url": "https://t.me/c/2117114565/204",
+     "from": "VISIONROOM",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "С широко закрытыми глазами",
+   "title_orig": "Eyes Wide Shut",
+   "year": 1999,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:204",
+     "date": "2026-12-17",
+     "url": "https://t.me/c/2117114565/204",
+     "from": "VISIONROOM",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Бегущий по лезвию",
+   "title_orig": "Blade Runner",
+   "year": 1982,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:204",
+     "date": "2026-12-17",
+     "url": "https://t.me/c/2117114565/204",
+     "from": "VISIONROOM",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Рипли",
+   "title_orig": "Ripley",
+   "year": 2024,
+   "type": "Сериал",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:204",
+     "date": "2026-12-17",
+     "url": "https://t.me/c/2117114565/204",
+     "from": "VISIONROOM",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "Грозовой перевал",
+   "title_orig": "Wuthering Heights",
+   "year": null,
+   "type": "Фильм",
+   "confidence": "check",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:204",
+     "date": "2026-12-17",
+     "url": "https://t.me/c/2117114565/204",
+     "from": "VISIONROOM",
      "via": "Telegram"
     }
    ]

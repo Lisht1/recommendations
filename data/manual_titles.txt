@@ -805,3 +805,13 @@ tg:203|Лона|Lona||A|?|
 tg:203|Секиро: Без поражений|Sekiro: No Defeat||A|?|
 tg:203|Призрак Цусимы|Ghost of Tsushima||A|?|
 tg:203|Кагурабати|Kagurabachi||A|?|
+
+# автообновление 2026-12-17
+tg:204|Бегущий по лезвию 2049|Blade Runner 2049|2017|F|+|
+tg:204|Любовное настроение|In the Mood for Love|2000|F|+|
+tg:204|Конформист|Il conformista|1970|F|+|
+tg:204|Ида|Ida|2013|F|+|
+tg:204|С широко закрытыми глазами|Eyes Wide Shut|1999|F|+|
+tg:204|Бегущий по лезвию|Blade Runner|1982|F|+|
+tg:204|Рипли|Ripley|2024|S|+|
+tg:204|Грозовой перевал|Wuthering Heights||F|?|

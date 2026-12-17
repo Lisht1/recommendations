@@ -1,6 +1,6 @@
 # Черновой список рекомендаций
 
-Найдено **629** уникальных названий, из них проверить: **49**, ссылок на Кинопоиск без названия: **18**. Не распознано постов: **9**, пропущено (не про кино): **7**.
+Найдено **636** уникальных названий, из них проверить: **50**, ссылок на Кинопоиск без названия: **18**. Не распознано постов: **9**, пропущено (не про кино): **7**.
 
 Как поправить: напиши в чат номер источника и правильное название, например `tg:89 — Куб (1997)`.
 
@@ -57,8 +57,9 @@
 | Секиро: Без поражений / Sekiro: No Defeat | [tg:203](https://t.me/c/2117114565/203) |  |
 | Призрак Цусимы / Ghost of Tsushima | [tg:203](https://t.me/c/2117114565/203) |  |
 | Кагурабати / Kagurabachi | [tg:203](https://t.me/c/2117114565/203) |  |
+| Грозовой перевал / Wuthering Heights | [tg:204](https://t.me/c/2117114565/204) |  |
 
-## Фильм (140)
+## Фильм (145)
 
 | Название | Источник | Заметка |
 |---|---|---|
@@ -70,7 +71,8 @@
 | Альтер / Altered (2025) | [ig:193](https://www.instagram.com/reel/DONhYzciJzy/) | Том Фелтон |
 | Артемис Фаул / Artemis Fowl (2020) | [ig:215](https://www.instagram.com/reel/DG6EnlFs9GC/) |  |
 | Банши Инишерина / The Banshees of Inisherin (2022) | [tg:2](https://t.me/c/2117114565/2) |  |
-| Бегущий по лезвию 2049 / Blade Runner 2049 (2017) | [ig:223](https://www.instagram.com/reel/C94vt95xhQl/) | из видео |
+| Бегущий по лезвию / Blade Runner (1982) | [tg:204](https://t.me/c/2117114565/204) |  |
+| Бегущий по лезвию 2049 / Blade Runner 2049 (2017) | [ig:223](https://www.instagram.com/reel/C94vt95xhQl/), [tg:204](https://t.me/c/2117114565/204) | из видео |
 | Бедные-несчастные / Poor Things (2023) | [tg:80](https://t.me/c/2117114565/80) |  |
 | Безумное свидание / FolleMente (2025) | [ig:137](https://www.instagram.com/reel/DZctu_jN-fr/) |  |
 | Билет в рай / Ticket to Paradise (2022) | [ig:157](https://www.instagram.com/reel/DVlIi2QjGkF/) |  |
@@ -115,6 +117,7 @@
 | Звёздный десант / Starship Troopers (1997) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Здесь был Юра (2025) | [tg:149](https://t.me/c/2117114565/149) |  |
 | Золотой компас / The Golden Compass (2007) | [ig:182](https://www.instagram.com/reel/DR2HgaSCUts/) | из видео |
+| Ида / Ida (2013) | [tg:204](https://t.me/c/2117114565/204) |  |
 | Идиократия / Idiocracy (2006) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Интуиция / Serendipity (2001) | [ig:182](https://www.instagram.com/reel/DR2HgaSCUts/) | из видео |
 | История бетона / The History of Concrete (2026) | [tg:199](https://t.me/c/2117114565/199) | tmdb=movie/1596296 |
@@ -127,12 +130,14 @@
 | Колумбус / Columbus (2017) | [tg:49](https://t.me/c/2117114565/49) |  |
 | Комната / Room (2015) | [ig:224](https://www.instagram.com/reel/C8y93yZOAn9/) | из видео |
 | Конец Оук-стрит / The End of Oak Street (2026) | [ig:155](https://www.instagram.com/reel/DWW6KQfkdYt/) |  |
+| Конформист / Il conformista (1970) | [tg:204](https://t.me/c/2117114565/204) |  |
 | Королевство зверей / The Animal Kingdom (2023) | [ig:173](https://www.instagram.com/reel/DSpMb8tioLd/) |  |
 | Король воров / King of Thieves (2018) | [ig:156](https://www.instagram.com/reel/DWGlvTtx8s8/) |  |
 | Кошачьи миры Луиса Уэйна / The Electrical Life of Louis Wain (2021) | [ig:174](https://www.instagram.com/reel/DSh--vMCGwG/) |  |
 | Край тени / The Shadow's Edge (2025) | [ig:168](https://www.instagram.com/reel/DUqe3UvCLHx/) | Джеки Чан |
 | Летят журавли (1957) | [tg:151](https://t.me/c/2117114565/151) |  |
 | Лило и Стич / Lilo & Stitch (2025) | [tg:129](https://t.me/c/2117114565/129) |  |
+| Любовное настроение / In the Mood for Love (2000) | [tg:204](https://t.me/c/2117114565/204) |  |
 | Малыш на драйве / Baby Driver (2017) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Марти Великолепный / Marty Supreme (2025) | [tg:137](https://t.me/c/2117114565/137) | номинант на «Оскар» |
 | Маска / The Mask (1994) | [ig:222](https://www.instagram.com/reel/C_IJM-VsuBy/) | из видео |
@@ -169,6 +174,7 @@
 | Реальные упыри / What We Do in the Shadows (2014) | [tg:2](https://t.me/c/2117114565/2) |  |
 | Реинкарнация / Hereditary (2018) | [ig:224](https://www.instagram.com/reel/C8y93yZOAn9/) | из видео |
 | Рейд / The Raid: Redemption (2011) | [tg:169](https://t.me/c/2117114565/169) | из видео |
+| С широко закрытыми глазами / Eyes Wide Shut (1999) | [tg:204](https://t.me/c/2117114565/204) |  |
 | Северус Снегг и Мародёры / Severus Snape and the Marauders (2016) | [ig:178](https://www.instagram.com/p/DRsjB_mCqbV/) | из карусели |
 | Секретный агент / The Secret Agent (2025) | [tg:137](https://t.me/c/2117114565/137) | номинант на «Оскар» |
 | Семь лет в Тибете / Seven Years in Tibet (1997) | [tg:2](https://t.me/c/2117114565/2) |  |
@@ -203,7 +209,7 @@
 | Я — Куба (1964) | [tg:151](https://t.me/c/2117114565/151) |  |
 | Я, снова я и Ирэн / Me, Myself & Irene (2000) | [ig:222](https://www.instagram.com/reel/C_IJM-VsuBy/) | из видео |
 
-## Сериал (84)
+## Сериал (85)
 
 | Название | Источник | Заметка |
 |---|---|---|
@@ -269,6 +275,7 @@
 | Презумпция невиновности / Presumed Innocent (2024) | [tg:37](https://t.me/c/2117114565/37) |  |
 | Призраки / Ghosts (2019) | [ig:217](https://www.instagram.com/reel/DEPDzBPukzD/) | из видео |
 | Репетиция / The Rehearsal (2022) | [tg:140](https://t.me/c/2117114565/140) |  |
+| Рипли / Ripley (2024) | [tg:204](https://t.me/c/2117114565/204) |  |
 | Рустер / Rooster (2026) | [ig:143](https://www.instagram.com/reel/DYelvmAO9uA/) |  |
 | Рыцарь Семи Королевств / A Knight of the Seven Kingdoms (2026) | [tg:158](https://t.me/c/2117114565/158) |  |
 | Следопыты / The Wayfinders (2024) | [ig:177](https://www.instagram.com/reel/DSfiq5qDHzK/) | из видео |
