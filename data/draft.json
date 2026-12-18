@@ -13040,6 +13040,24 @@
      "via": "Telegram"
     }
    ]
+  },
+  {
+   "title_ru": "Самозванка",
+   "title_orig": "Phony",
+   "year": 2024,
+   "type": "Сериал",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:205",
+     "date": "2026-12-18",
+     "url": "https://t.me/c/2117114565/205",
+     "from": "@white_nut8",
+     "via": "Telegram"
+    }
+   ]
   }
  ],
  "unknown": [
