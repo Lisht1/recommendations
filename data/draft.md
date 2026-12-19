@@ -1,6 +1,6 @@
 # Черновой список рекомендаций
 
-Найдено **637** уникальных названий, из них проверить: **50**, ссылок на Кинопоиск без названия: **18**. Не распознано постов: **10**, пропущено (не про кино): **7**.
+Найдено **637** уникальных названий, из них проверить: **50**, ссылок на Кинопоиск без названия: **18**. Не распознано постов: **9**, пропущено (не про кино): **7**.
 
 Как поправить: напиши в чат номер источника и правильное название, например `tg:89 — Куб (1997)`.
 
@@ -617,7 +617,7 @@
 | Принц драконов / The Dragon Prince (2018) | [ig:49](https://www.instagram.com/reel/DOmCvq0jp0k/) |  |
 | Прыгуны / Hoppers (2026) | [tg:149](https://t.me/c/2117114565/149) | Pixar |
 | Пёс-самурай и город кошек / Paws of Fury: The Legend of Hank (2022) | [ig:197](https://www.instagram.com/p/DLEh5zcKa93/) | из карусели |
-| Рэй Ганн / Ray Gunn (2026) | [ig:148](https://www.instagram.com/p/DXY2ozrDFTl/) | из карусели |
+| Рэй Ганн / Ray Gunn (2026) | [ig:148](https://www.instagram.com/p/DXY2ozrDFTl/), [tg:206](https://t.me/c/2117114565/206) | из карусели |
 | Секретный уровень / Secret Level | [tg:203](https://t.me/c/2117114565/203) | 2 сезон |
 | Сумерки богов / Twilight of the Gods (2024) | [tg:73](https://t.me/c/2117114565/73) |  |
 | Сёстры Гримм / The Sisters Grimm | [ig:0](https://www.instagram.com/reel/Dd3Y-0eD04B/) | мультсериал Apple TV+ |
@@ -683,4 +683,3 @@
 - [ig:203](https://www.instagram.com/reel/DI3mbu1twNg/) мультфильм
 - [tg:186](https://t.me/c/2117114565/186) https://www.instagram.com/reel/DfCxKjcCAd9/?srtk=MXJ6ZTNiNmIyb2xpdQ==
 - [tg:187](https://t.me/c/2117114565/187) https://www.instagram.com/reel/DdaxhGsthT4/?exln=MXNnbTdxcmV6N3I1OA==
-- [tg:206](https://t.me/c/2117114565/206) 🔥На Netflix вышел мультфильм «Рэй Ганн» от создателя «Рататуя» и «Суперсемейки»  — возможно: «Рэй Ганн», «Рататуя», «Суперсемейки»
