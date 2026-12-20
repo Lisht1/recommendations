@@ -1,6 +1,6 @@
 # Черновой список рекомендаций
 
-Найдено **637** уникальных названий, из них проверить: **50**, ссылок на Кинопоиск без названия: **18**. Не распознано постов: **9**, пропущено (не про кино): **7**.
+Найдено **640** уникальных названий, из них проверить: **50**, ссылок на Кинопоиск без названия: **18**. Не распознано постов: **9**, пропущено (не про кино): **7**.
 
 Как поправить: напиши в чат номер источника и правильное название, например `tg:89 — Куб (1997)`.
 
@@ -209,7 +209,7 @@
 | Я — Куба (1964) | [tg:151](https://t.me/c/2117114565/151) |  |
 | Я, снова я и Ирэн / Me, Myself & Irene (2000) | [ig:222](https://www.instagram.com/reel/C_IJM-VsuBy/) | из видео |
 
-## Сериал (86)
+## Сериал (88)
 
 | Название | Источник | Заметка |
 |---|---|---|
@@ -239,6 +239,7 @@
 | Игра в пирамиду / Pyramid Game (2024) | [ig:206](https://www.instagram.com/reel/DIszpbni5Mx/) | из видео |
 | Игра смерти / Death's Game (2023) | [ig:206](https://www.instagram.com/reel/DIszpbni5Mx/) | из видео |
 | Идеальная пара / The Perfect Couple (2024) | [ig:214](https://www.instagram.com/reel/DEcxZESIQBk/) | из видео |
+| Извне / From (2022) | [tg:208](https://t.me/c/2117114565/208) |  |
 | Инстинкт / Instinct (2018) | [tg:191](https://t.me/c/2117114565/191) | из видео |
 | Каннам: Обратная сторона / Gangnam B-Side (2024) | [ig:206](https://www.instagram.com/reel/DIszpbni5Mx/) | из видео |
 | Каштановый человечек / The Chestnut Man (2021) | [ig:141](https://www.instagram.com/reel/DYj0FSnKoG0/) | 2 сезон «Прятки» |
@@ -294,13 +295,14 @@
 | Хаос / Kaos (2024) | [tg:37](https://t.me/c/2117114565/37) |  |
 | Харлан Кобен. Невиновен / El inocente (2021) | [ig:211](https://www.instagram.com/reel/DHI-nAdNHG2/) | из видео |
 | Хроники Шаннары / The Shannara Chronicles (2016) | [ig:180](https://www.instagram.com/reel/DSA7Zd1Dkd_/) |  |
+| Чепелуэйт / Chapelwaite (2021) | [tg:208](https://t.me/c/2117114565/208) |  |
 | Шоу восьми / The 8 Show (2024) | [ig:206](https://www.instagram.com/reel/DIszpbni5Mx/) | из видео |
 | Эйфория / Euphoria (2019) | [tg:158](https://t.me/c/2117114565/158) |  |
 | Энн с двумя Н / Anne with an E (2017) | [ig:182](https://www.instagram.com/reel/DR2HgaSCUts/) | из видео |
 | Эрик / Eric (2024) | [tg:15](https://t.me/c/2117114565/15) |  |
 | Этернавт / El Eternauta (2025) | [ig:204](https://www.instagram.com/reel/DJTxgWTNvCd/) | из видео |
 
-## Аниме (275)
+## Аниме (276)
 
 | Название | Источник | Заметка |
 |---|---|---|
@@ -396,6 +398,7 @@
 | Золотой Вермеил / Vermeil in Gold (2022) | [ig:115](https://www.instagram.com/p/DEngZCvzdsc/) | из карусели |
 | И наступит рассвет / Hanarokushou ga Akeru Hi ni (2026) | [ig:148](https://www.instagram.com/p/DXY2ozrDFTl/) | из карусели |
 | Игра друзей / Tomodachi Game (2022) | [ig:46](https://www.instagram.com/reel/DPghZHDDCKo/) | из видео: Подборка из пяти аниме, где главные герои отличаются выдающимся интеллектом и гениальностью. |
+| Из Нового света / From the New World (2012) | [tg:209](https://t.me/c/2117114565/209) |  |
 | Иллюзия рая / Tengoku Daimakyou (2023) | [tg:127](https://t.me/c/2117114565/127) | из видео |
 | Иллюзия рая / Heavenly Delusion (2023) | [ig:20](https://www.instagram.com/reel/DU_UqnOAEfP/), [ig:45](https://www.instagram.com/p/DO8xId-goKA/) | из видео: топ-3 непопулярных аниме; из карусели |
 | Интервью с монстрами / Interviews with Monster Girls (2017) | [ig:111](https://www.instagram.com/p/DESpFyEyMHK/) | из карусели |
