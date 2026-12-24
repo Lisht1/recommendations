@@ -13119,6 +13119,24 @@
      "via": "Telegram"
     }
    ]
+  },
+  {
+   "title_ru": "Суперчудаки",
+   "title_orig": "The Wonderfools",
+   "year": null,
+   "type": "Сериал",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:210",
+     "date": "2026-12-24",
+     "url": "https://t.me/c/2117114565/210",
+     "from": "@ed.prokino",
+     "via": "Telegram"
+    }
+   ]
   }
  ],
  "unknown": [
