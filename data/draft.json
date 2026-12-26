@@ -13237,6 +13237,15 @@
    "via": "Telegram",
    "note": "https://www.instagram.com/reel/DdaxhGsthT4/?exln=MXNnbTdxcmV6N3I1OA==",
    "reason": "Ролик закрыт или удалён в Instagram — открой и впиши название сам"
+  },
+  {
+   "src": "tg:212",
+   "date": "2026-12-26",
+   "url": "https://t.me/c/2117114565/212",
+   "from": "Свои посты",
+   "via": "Telegram",
+   "note": "https://kino.watch/item/view/128509/s0e1",
+   "reason": "ИИ посмотрел пост, но названий не нашёл"
   }
  ],
  "skipped": [
