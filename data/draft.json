@@ -13155,6 +13155,24 @@
      "via": "Telegram"
     }
    ]
+  },
+  {
+   "title_ru": "Оставленные",
+   "title_orig": "The Holdovers",
+   "year": 2023,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:213",
+     "date": "2027-01-01",
+     "url": "https://t.me/c/2117114565/213",
+     "from": "@nikolumos",
+     "via": "Telegram"
+    }
+   ]
   }
  ],
  "unknown": [
