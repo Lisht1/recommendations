@@ -13191,6 +13191,42 @@
      "via": "Telegram"
     }
    ]
+  },
+  {
+   "title_ru": "От чужого имени",
+   "title_orig": "En nombre de otro",
+   "year": null,
+   "type": "Фильм",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:215",
+     "date": "2027-01-01",
+     "url": "https://t.me/c/2117114565/215",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
+  },
+  {
+   "title_ru": "12 12 12",
+   "title_orig": "12 12 12",
+   "year": null,
+   "type": "Сериал",
+   "confidence": "high",
+   "kp_id": null,
+   "notes": [],
+   "sources": [
+    {
+     "src": "tg:216",
+     "date": "2027-01-01",
+     "url": "https://t.me/c/2117114565/216",
+     "from": "Свои посты",
+     "via": "Telegram"
+    }
+   ]
   }
  ],
  "unknown": [
